@@ -1,6 +1,6 @@
 Welcome to the CryptPad wiki!
 
-This space is available for community curation of tips for a variety of CryptPad configurations.
+This space is available for community curation of tips for a variety of CryptPad configurations. Feel ree to add new content.
 
 For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org).
 
