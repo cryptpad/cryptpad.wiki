@@ -4,7 +4,7 @@ This space is available for community curation of tips for a variety of CryptPad
 
 For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org).
 
-## Running CryptPad
+## Deploying CryptPad
 * **[Installation guide](Installation-guide) - start here!**
 * [Daemonization](Daemonization)
 * [Reverse proxy](Reverse-proxy)
