@@ -47,7 +47,7 @@ That's it for basic usage. If you are using CryptPad locally, this is good enoug
 
 ## Going further
 
-If you are planning to deploy CryptPad on public internet, you may want to [run CryptPad as a daemon](Daemonization) and [put it behind a reverse proxy](Reverse-proxy).
+If you are planning to deploy CryptPad on public internet, you may want to [run CryptPad as a daemon](Daemonization), [put it behind a reverse proxy](Reverse-proxy) and [configure CSP](CSP-headers).
 
 > **WARNING**: CryptPad cannot run in a subfolder. Make sure you configure your server to access it through the root domain or a subdomain.
 
