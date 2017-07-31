@@ -4,15 +4,11 @@ This space is available for community curation of tips for a variety of CryptPad
 
 For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org).
 
-## Configuring CryptPad with reverse proxies
-
-* [Nginx](Nginx)
-* [Apache](Apache)
+## Running CryptPad
+* Installation guide
+* [Daemonization](Daemonization)
+* [Reverse proxy](Reverse-proxy)
 
 ## Customizing CryptPad
-
+* [Developing](Developing)
 * [Translation guide](https://github.com/xwiki-labs/cryptpad/blob/master/customize.dist/translations/README.md)
-
-## Keeping your server running
-
-* [Daemonization](Daemonization)
