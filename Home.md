@@ -8,6 +8,7 @@ For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#
 * **[Installation guide](Installation-guide) - start here!**
 * [Daemonization](Daemonization)
 * [Reverse proxy](Reverse-proxy)
+* [Content Security Policy](CSP-headers)
 
 ## Customizing CryptPad
 * [Developing](Developing)
