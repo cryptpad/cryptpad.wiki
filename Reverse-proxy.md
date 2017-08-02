@@ -1,5 +1,7 @@
 In production, you will probably want to run CryptPad with a reverse proxy in front to handle requests.
 
+> **WARNING**: CryptPad cannot run in a subfolder. Make sure you configure your server to access it through the root domain or a subdomain.
+
 We use [nginx](https://nginx.org), but you can use any similarly capable proxy software.
 
 # nginx
