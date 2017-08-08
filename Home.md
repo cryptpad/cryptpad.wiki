@@ -6,10 +6,13 @@ For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#
 
 ## Deploying CryptPad
 * **[Installation guide](Installation-guide) - start here!**
+
+For production environments:
 * [Daemonization](Daemonization)
 * [Reverse proxy](Reverse-proxy)
 * [Content Security Policy](CSP-headers)
 
 ## Customizing CryptPad
+* [Customizing CryptPad](Customizing)
 * [Developing](Developing)
 * [Translation guide](https://github.com/xwiki-labs/cryptpad/blob/master/customize.dist/translations/README.md)
