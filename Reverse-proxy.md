@@ -9,7 +9,8 @@ We use [nginx](https://nginx.org), but you can use any similarly capable proxy s
 
 # Apache
 [Example configuration](https://github.com/xwiki-labs/cryptpad/wiki/Apache)
-See [#130](https://github.com/xwiki-labs/cryptpad/issues/130) for an example configuration file
+
+See [#130](https://github.com/xwiki-labs/cryptpad/issues/130) for the discussion
 
 # HAProxy
 Please see [this pad](https://cryptpad.fr/pad/#/1/view/+w1PikU0S3W8FjL1xgMmYA/wC9fuWYiCRKdsurFLwsRtDyi28dbQUZ-kr7bYOmMQf0/)
