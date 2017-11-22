@@ -4,13 +4,16 @@ In production, you will probably want to run CryptPad with a reverse proxy in fr
 
 We use [nginx](https://nginx.org), but you can use any similarly capable proxy software.
 
-# nginx
+## nginx
 [Example configuration](https://github.com/xwiki-labs/cryptpad/blob/master/docs/example.nginx.conf)
 
-# Apache
+Note that the version of Nginx distributed by your operating system may not support websockets.
+We recommend at least version `1.10.3`.
+
+## Apache
 [Example configuration](https://github.com/xwiki-labs/cryptpad/wiki/Apache)
 
 See [#130](https://github.com/xwiki-labs/cryptpad/issues/130) for the discussion
 
-# HAProxy
+## HAProxy
 Please see [this pad](https://cryptpad.fr/pad/#/1/view/+w1PikU0S3W8FjL1xgMmYA/wC9fuWYiCRKdsurFLwsRtDyi28dbQUZ-kr7bYOmMQf0/)
