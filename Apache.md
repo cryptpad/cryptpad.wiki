@@ -1,6 +1,7 @@
 # Apache virtual host file
 
-Replace localhost by the IP of your server and 3000 by your custom port if different
+Replace localhost by the IP of your server and 3000 by your custom port if different.
+Make sure you have loaded mod_proxy_wstunnel.
 
 ```
 <VirtualHost *:80>
