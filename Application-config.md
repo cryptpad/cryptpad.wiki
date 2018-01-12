@@ -124,7 +124,7 @@ Below, implement your function...
         ]);
 
         twitter.onclick = function () {
-            var link = config.origin + config.pathname + hashes.viewHash;
+            var link = config.origin + config.pathname + '#' + hashes.viewHash;
             // share the link to Twitter...
         };
 
