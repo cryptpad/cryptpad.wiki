@@ -84,6 +84,8 @@ If you prefer not to have a creation screen, you can set this to false.
 
 ## config.customizeShareOptions
 
+**Warning** this is still an experimental API, and it is very likely to break.
+
 If this entry has a function for a value, it will be used to populate the _share menu_ found in the toolbar of most of our applications.
 
 At the top of your `application_config.js`, change the `define` call such that it loads `hyperscript`.
