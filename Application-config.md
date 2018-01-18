@@ -86,7 +86,7 @@ If you prefer not to have a creation screen, you can set this to false.
 
 **Warning** this is still an experimental API, and it is very likely to break.
 
-If this entry has a function for a value, it will be used to populate the _share menu_ found in the toolbar of most of our applications.
+If this entry has a function for a value, it will be used to populate the _share modal_ found in the toolbar of most of our applications.
 
 At the top of your `application_config.js`, change the `define` call such that it loads `hyperscript`.
 
@@ -108,7 +108,7 @@ Below, implement your function...
 
 
 ```
-    config.customizeShareOptions = function (hashes, options, config) {
+    config.customizeShareOptions = function (hashes, tabs, config) {
         if (config.type === 'FILE') {
             // this is being called from the /file/ app
             // if we don't want to do anything to that menu
@@ -130,9 +130,11 @@ Below, implement your function...
             // share the link to Twitter...
         };
 
-        // let's separate our menu from the default actions with a divider
-        options.push(h('hr')); // add an HR element to the menu
-        options.push(twitter);
+        // let's add a new tab in the share modal for Twitter
+        tabs.push({
+            title: "Twitter",
+            content: twitter
+        });
     };
 ```
 
