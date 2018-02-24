@@ -17,3 +17,6 @@ See [#130](https://github.com/xwiki-labs/cryptpad/issues/130) for the discussion
 
 ## HAProxy
 Please see [this pad](https://cryptpad.fr/pad/#/1/view/+w1PikU0S3W8FjL1xgMmYA/wC9fuWYiCRKdsurFLwsRtDyi28dbQUZ-kr7bYOmMQf0/)
+
+## Traefik
+Please refer to this [Docker guide](https://github.com/xwiki-labs/cryptpad/wiki/Docker-(with-Nginx-and-Traefik)) for an example of how to properly configure Traefik to work with Cryptpad (including the sandbox subdomain).
