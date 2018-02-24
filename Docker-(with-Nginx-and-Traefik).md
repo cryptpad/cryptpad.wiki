@@ -18,7 +18,7 @@ Table of Contents
 
 ## Some Preliminary Assumptions
 The examples below assume you are:
-1. Using the Docker Cryptpad image directly linked in the Cryptpad in repo, which you can find more information about here https://github.com/xwiki-labs/cryptpad/blob/master/docs/cryptpad-docker.md. 
+1. Using the Docker Cryptpad image directly linked in the Cryptpad repo, which you can find more information about here https://github.com/xwiki-labs/cryptpad/blob/master/docs/cryptpad-docker.md. 
 2. Setting up Cryptpad behind a reverse proxy. They cover configuration of both Nginx and Traefik.
 
 With that out of the way, let's get started!
