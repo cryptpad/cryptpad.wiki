@@ -11,6 +11,7 @@ For production environments:
 * [Daemonization](Daemonization)
 * [Reverse proxy](Reverse-proxy)
 * [Content Security Policy](CSP-headers)
+* [Docker](Docker-(with-Nginx-and-Traefik))
 
 ## Customizing CryptPad
 * [Customizing CryptPad](Customizing)
