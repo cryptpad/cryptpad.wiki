@@ -433,7 +433,7 @@ networks:
 ```
 // httpSafePort: 3001,
 [...]
-httpSafeOrigin: "'" + safeDomain + "'"
+httpSafeOrigin: "'" + safeDomain + "'",
 ```
 
 * That's it for the base changes  to `data/customize/config.js`. However, feel free to configure it further to your group's needs. Next, we will edit Cryptpad's other main configuration file.
