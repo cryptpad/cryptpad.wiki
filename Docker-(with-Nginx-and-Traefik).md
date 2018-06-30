@@ -71,7 +71,7 @@ server {
     server_name cryptpad.example.net sandbox.example.net;
 
     ssl_certificate         /home/cryptpad/.acme.sh/cryptpad.example.net/fullchain.cer;
-    ssl_certificate_key     /home/cryptpad/.acme.sh/cryptpad.example.net/your-main-domain.com.key;
+    ssl_certificate_key     /home/cryptpad/.acme.sh/cryptpad.example.net/cryptpad.example.net.key;
     ssl_trusted_certificate /home/cryptpad/.acme.sh/cryptpad.example.net/ca.cer;
 
     ssl_dhparam /etc/nginx/dhparam.pem;
