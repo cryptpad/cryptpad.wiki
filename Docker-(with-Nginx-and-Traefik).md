@@ -67,147 +67,95 @@ upstream docker-cryptpad {
 }
 
 server {
-    listen 80;
-    listen 443 ssl;
+    listen 443 ssl http2;
+    server_name cryptpad.example.net sandbox.example.net;
 
-    server_name cryptpad.example.net www.cryptpad.example.net;
+    ssl_certificate         /home/cryptpad/.acme.sh/cryptpad.example.net/fullchain.cer;
+    ssl_certificate_key     /home/cryptpad/.acme.sh/cryptpad.example.net/your-main-domain.com.key;
+    ssl_trusted_certificate /home/cryptpad/.acme.sh/cryptpad.example.net/ca.cer;
 
-    ssl_certificate         /etc/letsencrypt/cryptpad.example.net/fullchain.pem;
-    ssl_certificate_key     /etc/letsencrypt/cryptpad.example.net/privkey.pem;
-    ssl_trusted_certificate /etc/letsencrypt/cryptpad.example.net/cert.pem;
-    include /etc/letsencrypt/options-ssl-nginx.conf;
-    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
-
-    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
-    add_header X-XSS-Protection "1; mode=block";
-    add_header X-Content-Type-Options nosniff;
-    # add_header X-Frame-Options "SAMEORIGIN";
-
-    if ($args ~ ver=) {
-        set $cacheControl max-age=31536000;
-    }
-    # Will not set any header if it is emptystring
-    add_header Cache-Control $cacheControl;
-    set $styleSrc   "'unsafe-inline' 'self'";
-    set $scriptSrc  "'unsafe-inline' 'self'";
-    set $connectSrc "'self' wss://cryptpad.example.net";
-    set $fontSrc    "'self'";
-    set $imgSrc     "data: * blob:";
-    set $frameSrc   "'self' sandbox.example.net";
-
-    if ($uri = /pad/inner.html) {
-        set $scriptSrc "'self' 'unsafe-eval' 'unsafe-inline'";
-    }
-    add_header Content-Security-Policy "default-src 'none'; style-src $styleSrc; script-src $scriptSrc; connect-src $connectSrc; font-src $fontSrc; img-src $imgSrc; frame-src $frameSrc;";
-    
-    location / {
-        proxy_redirect off;
-        proxy_set_header   Host $host;
-        proxy_set_header   X-Real-IP $remote_addr;
-        proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header   X-Forwarded-Host $server_name;
-
-        proxy_pass http://docker-cryptpad;
-    }
-
-    location = /cryptpad_websocket {
-        proxy_redirect off;
-        proxy_set_header X-Real-IP $remote_addr;
-        proxy_set_header Host $host;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-
-        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
-        # WebSocket support (nginx 1.4)
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection $connection_upgrade;
-
-        proxy_pass http://docker-cryptpad/cryptpad_websocket;
-    }
-
-    location = /api/config {
-       proxy_set_header X-Real-IP $remote_addr;
-       proxy_set_header Host $host;
-       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-
-       proxy_pass http://docker-cryptpad/api/config;
-    }
-
-    if ($scheme != "https") {
-        return 301 https://$host$request_uri;
-    }
-}
-
-server {
-    listen 80;
-    listen 443 ssl;
-
-    server_name sandbox.example.net www.sandbox.example.net;
-
-    ssl_certificate         /etc/letsencrypt/sandbox.example.net/fullchain.pem;
-    ssl_certificate_key     /etc/letsencrypt/sandbox.example.net/privkey.pem;
-    ssl_trusted_certificate /etc/letsencrypt/sandbox.example.net/cert.pem;
-    include /etc/letsencrypt/options-ssl-nginx.conf;
-    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+    ssl_dhparam /etc/nginx/dhparam.pem;
+    ssl_session_timeout 5m;
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # omit SSLv3 because of POODLE
+    # ECDHE better than DHE (faster)  ECDHE & DHE GCM better than CBC (attacks on AES)  Everything better than SHA1 (deprecated)
+    ssl_ciphers 'ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-RSA-AES128-SHA:DHE-RSA-AES256-SHA:DHE-RSA-AES128-SHA';
+    ssl_prefer_server_ciphers on;
 
     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
     add_header X-XSS-Protection "1; mode=block";
     add_header X-Content-Type-Options nosniff;
     # add_header X-Frame-Options "SAMEORIGIN";
 
+    root /home/cryptpad/cryptpad;
+    index index.html;
+    error_page 404 /customize.dist/404.html;
+
     if ($args ~ ver=) {
         set $cacheControl max-age=31536000;
     }
     # Will not set any header if it is emptystring
     add_header Cache-Control $cacheControl;
-    set $styleSrc   "'unsafe-inline' 'self'";
-    set $scriptSrc  "'unsafe-inline' 'self'";
-    set $connectSrc "'self' wss://cryptpad.example.net";
-    set $fontSrc    "'self'";
+
+    set $styleSrc   "'unsafe-inline' 'self' cryptpad.example.net";
+    set $scriptSrc  "'self' cryptpad.example.net";
+    set $connectSrc "'self' https://cryptpad.example.net wss://cryptpad.example.net https://api.cryptpad.example.net wss://cryptpad.example.net cryptpad.example.net blob: cryptpad.example.net";
+    set $fontSrc    "'self' data: cryptpad.example.net";
     set $imgSrc     "data: * blob:";
-    set $frameSrc   "'self' sandbox.example.net";
+    set $frameSrc   "'self' sandbox.example.net blob:";
+    set $mediaSrc "* blob:";
+    set $childSrc "https://cryptpad.example.net";
+    set $workerSrc "https://cryptpad.example.net";
 
-    if ($uri = /pad/inner.html) {
-        set $scriptSrc "'self' 'unsafe-eval' 'unsafe-inline'";
+    set $unsafe 0;
+    if ($uri = "/pad/inner.html") { set $unsafe 1; }
+    if ($host != sandbox.example.net) { set $unsafe 0; }
+    if ($unsafe) {
+        set $scriptSrc "'self' 'unsafe-eval' 'unsafe-inline' cryptad.example.net";
     }
-    add_header Content-Security-Policy "default-src 'none'; style-src $styleSrc; script-src $scriptSrc; connect-src $connectSrc; font-src $fontSrc; img-src $imgSrc; frame-src $frameSrc;";
-    
-    location / {
-        proxy_redirect off;
-        proxy_set_header   Host $host;
-        proxy_set_header   X-Real-IP $remote_addr;
-        proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header   X-Forwarded-Host $server_name;
+    add_header Content-Security-Policy "default-src 'none'; child-src $childSrc; worker-src $workerSrc; media-src $mediaSrc; style-src $styleSrc; script-src $scriptSrc; connect-src $connectSrc; font-src $fontSrc; img-src $imgSrc; frame-src $frameSrc;";
 
+    location ^~ /cryptpad_websocket {
         proxy_pass http://docker-cryptpad;
-    }
-
-    location = /cryptpad_websocket {
-        proxy_redirect off;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
-        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
         # WebSocket support (nginx 1.4)
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection $connection_upgrade;
+        proxy_set_header Connection upgrade;
+    }
 
-        proxy_pass http://docker-cryptpad/cryptpad_websocket;
+    location ^~ /customize.dist/ {
+        # This is needed in order to prevent infinite recursion between /customize/ and the root
+    }
+    location ^~ /customize/ {
+        rewrite ^/customize/(.*)$ $1 break;
+        try_files /customize/$uri /customize.dist/$uri;
     }
 
     location = /api/config {
-       proxy_set_header X-Real-IP $remote_addr;
-       proxy_set_header Host $host;
-       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-
-       proxy_pass http://docker-cryptpad/api/config;
+        proxy_pass http://docker-cryptpad;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     }
 
-    if ($scheme != "https") {
-        return 301 https://$host$request_uri;
+    location ^~ /blob/ {
+        add_header Cache-Control max-age=31536000;
+        try_files $uri =404;
     }
+
+    location ^~ /datastore/ {
+        add_header Cache-Control max-age=0;
+        try_files $uri =404;
+    }
+
+    location ~ ^/(register|login|settings|user|pad|drive|poll|slide|code|whiteboard|file|media|profile|contacts|todo|filepicker|debug|kanban)$ {
+        rewrite ^(.*)$ $1/ redirect;
+    }
+
+    try_files /www/$uri /www/$uri/index.html /customize/$uri;
 }
 ```
 *Note: this configuration is currently tested and working with the `nginx-amplify` image, though it should also work with standalone nginx. If you need assistance on setting up the nginx-amplify container (such as writing the `docker-compose.yml` or getting it to talk with the Cryptpad container), you can reach out to me. In an effort to try to keep the material here more Cryptpad-focused, such parts are omitted.*
@@ -378,7 +326,7 @@ networks:
     contentSecurity: [
         "default-src 'none'",
         "style-src 'unsafe-inline' 'self'" + domain,
-        "script-src 'unsafe-inline' 'self'" + domain,
+        "script-src 'self' 'unsafe-inline'" + domain,
         "font-src 'self' data:" + domain,
 
         /*  child-src is used to restrict iframes to a set of allowed domains.
@@ -387,23 +335,23 @@ networks:
          *  it is recommended that you configure these fields to match the
          *  domain which will serve your CryptPad instance.
          */
-        "child-src blob:" + domain,
+        "child-src" + domain,
         // IE/Edge
-        "frame-src blob: " + safeDomain,
-
+        "frame-src 'self' " + safeDomain + " blob:",
         "media-src * blob:",
 
         /*  this allows connections over secure or insecure websockets
             if you are deploying to production, you'll probably want to remove
             the ws://* directive, and change '*' to your domain
          */
-        "connect-src 'self' wss: blob:" + domain,
+        "connect-src 'self' https://crytpad.example.net wss://crytpad.example.net https://api.crytpad.example.net wss://crytpad.example.net crytpad.example.net blob: crytpad.example.net",
 
         // data: is used by codemirror
-        "img-src 'self' data: blob:" + domain,
+        "img-src data: * blob:",
 
         // for accounts.cryptpad.fr authentication and pad2 cross-domain iframe sandbox
         "frame-ancestors *",
+        "worker-src" + domain,
     ].join('; '),
 
     // CKEditor requires significantly more lax content security policy in order to function.
@@ -412,17 +360,17 @@ networks:
         "style-src 'unsafe-inline' 'self'" + domain,
         // Unsafe inline, unsafe-eval are needed for ckeditor :(
         "script-src 'self' 'unsafe-eval' 'unsafe-inline'" + domain,
-        "font-src 'self'" + domain,
+        "font-src 'self' data:" + domain,
 
         /*  See above under 'contentSecurity' as to how these values should be
          *  configured for best effect.
          */
         "child-src" + domain,
         // IE/Edge
-        "frame-src " + safeDomain,
+        "frame-src 'self' " + safeDomain + " blob:",
 
         // see the comment above in the 'contentSecurity' section
-         "connect-src 'self' wss:" + domain,
+        "connect-src 'self' https://crytpad.example.net wss://crytpad.example.net https://api.crytpad.example.net wss://crytpad.example.net crytpad.example.net blob: crytpad.example.net",
 
         // (insecure remote) images are included by users of the wysiwyg who embed photos in their pads
         "img-src * blob:",
