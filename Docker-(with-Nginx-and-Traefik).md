@@ -34,7 +34,7 @@ $ git clone https://github.com/xwiki-labs/cryptpad.git
 ```
 $ docker build -t xwiki/cryptpad .
 [...]
-$ docker run -d -v $PWD/data/customize:/cryptpad/customize -v $PWD/data/files:/cryptpad/datastore -v $PWD/data/blob:/cryptpad/blob -v $PWD/data/blobstage:/cryptpad/blobstage -v $PWD/data/pins:/cryptpad/pins -p 3000:3000 --name cryptpad xwiki/cryptpad
+$ docker run -d -v $PWD/data/customize:/cryptpad/customize -v $PWD/data/files:/cryptpad/datastore -v $PWD/data/blob:/cryptpad/blob -v $PWD/data/blobstage:/cryptpad/blobstage -v $PWD/data/pins:/cryptpad/pins -v $PWD/data/tasks:/cryptpad/tasks -p 3000:3000 --name cryptpad xwiki/cryptpad
 ```
 * At this point, you should have a running Cryptpad container listening on port 3000, tied to the host also at 3000. 
 * The `-v ./data/customize:/cryptpad/customize` option in the `run` command tells Docker we would like to create and map the local directory `./data/customize` to the container directory `/cryptpad/customize`. This directory and its contents will persist even if we stop or completely remove the container. Upon first run, Cryptpad will copy all the resources from `customize.dist` into this directory. We will then be able to use the resources to (you guessed it) customize our Cryptpad instance.
