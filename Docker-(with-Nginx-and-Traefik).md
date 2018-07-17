@@ -191,7 +191,7 @@ services:
       - ./data/customize:/cryptpad/customize:rw
       - ./data/pins:/cryptpad/pins:rw
       - ./data/blob:/cryptpad/blob:rw
-      - ./data/blogstage:/cryptpad/blobstage:rw
+      - ./data/blobstage:/cryptpad/blobstage:rw
       - ./data/tasks:/cryptpad/tasks:rw
     networks:
       - proxy
@@ -296,6 +296,10 @@ services:
     volumes:
       - ./data/files:/cryptpad/datastore:rw
       - ./data/customize:/cryptpad/customize:rw
+      - ./data/pins:/cryptpad/pins:rw
+      - ./data/blob:/cryptpad/blob:rw
+      - ./data/blobstage:/cryptpad/blobstage:rw
+      - ./data/tasks:/cryptpad/tasks:rw
     networks:
       - proxy
     expose:
