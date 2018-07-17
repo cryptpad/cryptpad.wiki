@@ -37,8 +37,7 @@ $ docker build -t xwiki/cryptpad .
 $ docker run -d -v $PWD/data/customize:/cryptpad/customize -v $PWD/data/files:/cryptpad/datastore -v $PWD/data/blob:/cryptpad/blob -v $PWD/data/blobstage:/cryptpad/blobstage -v $PWD/data/pins:/cryptpad/pins -v $PWD/data/tasks:/cryptpad/tasks -p 3000:3000 --name cryptpad xwiki/cryptpad
 ```
 * At this point, you should have a running Cryptpad container listening on port 3000, tied to the host also at 3000. 
-* The `-v ./data/customize:/cryptpad/customize` option in the `run` command tells Docker we would like to create and map the local directory `./data/customize` to the container directory `/cryptpad/customize`. This directory and its contents will persist even if we stop or completely remove the container. Upon first run, Cryptpad will copy all the resources from `customize.dist` into this directory. We will then be able to use the resources to (you guessed it) customize our Cryptpad instance.
-* Similarly, the `-v ./data/files:/cryptpad/datastore` option in the `run` command tells Docker we would like to create and map the local directory `./data/files` to the container directory `/cryptpad/datastore`. This is where all the encrypted data of those who use the Cryptpad instance will be stored.
+* The `-v` option in the `run` command tells Docker we would like to create and map the local and container directory pair that follows. These directories and their contents will persist even if we stop or completely remove the container. Upon first run, Cryptpad will copy all the resources from `customize.dist` into the `customize` directory. We will then be able to use the resources to (you guessed it) customize our Cryptpad instance. 
 * If you run `ls -al` you should see the `./data` folder has been created. If you run `ls -al data/` you should also see that it has been populated.
 * Running `docker ps -a` will show you all your containers, including Cryptpad (which should be running). You can view its logs by running `docker logs cryptpad`, though as of now they will probably be rather empty. You can stop the container with `docker stop cryptpad` and remove it with `docker rm cryptpad`.
 * Also, if necessary, you can `sh` into the container like so: 
@@ -190,6 +189,10 @@ services:
     volumes:
       - ./data/files:/cryptpad/datastore:rw
       - ./data/customize:/cryptpad/customize:rw
+      - ./data/pins:/cryptpad/pins:rw
+      - ./data/blob:/cryptpad/blob:rw
+      - ./data/blogstage:/cryptpad/blobstage:rw
+      - ./data/tasks:/cryptpad/tasks:rw
     networks:
       - proxy
     expose:
