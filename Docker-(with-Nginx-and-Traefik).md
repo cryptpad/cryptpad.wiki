@@ -140,6 +140,11 @@ server {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     }
 
+    location ^~ /block/ {
+        add_header Cache-Control max-age=0;
+        try_files $uri =404;
+    }
+
     location ^~ /blob/ {
         add_header Cache-Control max-age=31536000;
         try_files $uri =404;
