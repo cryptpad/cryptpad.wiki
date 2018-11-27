@@ -14,6 +14,7 @@ Table of Contents
   * [Customizing Cryptpad](#customizing-cryptpad)
     * [Editing `data/customize/config.js`](#editing-datacustomizeconfigjs)
     * [Editing `data/customize/application_config.js`](#editing-datacustomizeapplication_configjs)
+  * [Maintenance](#maintenance)
   * [Wrapping Up](#wrapping-up)
 
 ## Some Preliminary Assumptions
@@ -425,6 +426,27 @@ define(['/common/application_config_internal.js'], function (AppConfig) {
 });
 
 ```
+
+## Maintenance
+* In order to make sure files and accounts are deleted as expected (e.g., if a file isn't pinned and you have `inactiveTime` set in `config.js`, a user requests to delete their account, etc.) we recommend you set a cronjob that will run the various maintenance scripts on a regular basis. 
+
+* First, create a file called `cryptpad-cron.sh` and add the following contents, substituting `container_name` with the name of your cryptpad container:
+
+```
+#!/bin/sh
+cd /opt/cryptpad
+docker exec container_name node expire-channels.js
+docker exec container_name node delete-inactive.js
+docker exec container_name node check-account-deletion.js
+```
+
+* Then, simply configure your crontab to run the script at your desired interval. We also output to a log file, like so:
+
+```
+0 4 * * 1 /opt/cryptpad/cryptpad-cron.sh 2>&1 >> /opt/cryptpad/cryptpad-cron.log
+```
+
+* That's it. Your cryptpad instance should now be automatically maintained at regular intervals! You may want to check the log file every now and then for any irregularities / if you run into issues. 
 
 ## Wrapping Up
 * After following these examples, you should have a running and functional Cryptpad-Docker instance, reachable via `https://cryptpad.example.net`. If you run into trouble, post in the Matrix Cryptpad room, as I'm most easy to get a hold of there. 
