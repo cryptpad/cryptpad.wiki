@@ -96,7 +96,7 @@ server {
     add_header Cache-Control $cacheControl;
 
     set $styleSrc   "'unsafe-inline' 'self' cryptpad.example.net";
-    set $scriptSrc  "'self' cryptpad.example.net";
+    set $scriptSrc  "'self' sandbox.example.net";
     set $connectSrc "'self' https://cryptpad.example.net wss://cryptpad.example.net https://api.cryptpad.example.net wss://cryptpad.example.net cryptpad.example.net blob: cryptpad.example.net";
     set $fontSrc    "'self' data: cryptpad.example.net";
     set $imgSrc     "data: * blob:";
@@ -324,21 +324,21 @@ networks:
 
 ### Editing `data/customize/config.js`
 * The `data/customize/config.js` file is one of the application's two main configuration files. Here you will be able to configure how much storage is allocated for each user, what kind of storage method is used, whether you want users to be able to donate to the developers, and more. The basic options to set, though, are as follows.
-* First, set the domain value to your chosen domain name. Also, create a new variable to store our sandbox domain name. Note that the space between the apostrophe and https is intentional for the `domain` variable: 
+* First, set the domain value to your chosen domain name. Also, create a new variable to store our sandbox domain name: 
   
 ```
-  var domain = ' https://cryptpad.example.net/';
+  var _domain = 'https://cryptpad.example.net/';
   var safeDomain = 'https://sandbox.example.net/'
 ```
 
-* Next, restrict most `contentSecurity` and `padContentSecurity` sources (besides media) to be loaded from the domain or safeDomain. Set the `script-src` value under `contentSecurity` to execute in-line scripts (required to use the safe domain). Remove the insecure websockets directives(`ws://`) and restrict the secure ones to our domain value.
+* Next, restrict most `contentSecurity` and `padContentSecurity` sources (besides media) to be loaded from the domain or safeDomain. Remove the insecure websockets directives(`ws://`) and restrict the secure ones to our domain value.
 
 ```
 [...]
     contentSecurity: [
         "default-src 'none'",
         "style-src 'unsafe-inline' 'self'" + domain,
-        "script-src 'self' 'unsafe-inline'" + domain,
+        "script-src 'self' " + safeDomain,
         "font-src 'self' data:" + domain,
 
         /*  child-src is used to restrict iframes to a set of allowed domains.
@@ -393,7 +393,7 @@ networks:
 ```
 // httpSafePort: 3001,
 [...]
-httpSafeOrigin: "'" + safeDomain + "'",
+httpSafeOrigin: safeDomain,
 ```
 
 * That's it for the base changes  to `data/customize/config.js`. However, feel free to configure it further to your group's needs. Next, we will edit Cryptpad's other main configuration file.
@@ -429,4 +429,9 @@ define(['/common/application_config_internal.js'], function (AppConfig) {
 ## Wrapping Up
 * After following these examples, you should have a running and functional Cryptpad-Docker instance, reachable via `https://cryptpad.example.net`. If you run into trouble, post in the Matrix Cryptpad room, as I'm most easy to get a hold of there. 
 * Also, if you have recommendations, improvements, etc. please change as you see fit. I am neither an expert at JS nor Docker, just someone that likes both enough to spend time trying to figure things out. 
-* Finally, keep an eye out for updates, as the Cryptpad team does publish new releases rather regularly. The `data/` folder is ignored by git by default, so you don't have to worry about a `git pull` deleting your configs. However, you should either `git stash` (and then `git stash pop` after the checkout) your `docker-compose.yml` file or create a backup.
+* Finally, keep an eye out for updates, as the Cryptpad team does publish new releases rather regularly. The `data/` folder is ignored by git by default, so you don't have to worry about a `git pull` deleting your configs. However, you should either create a backup, add necessary files to `.gitignore`, or follow something like the following procedure if you've made edits outside the `data/` directory: 
+1. `git fetch` to download updates from the repository
+2. `git status` to check which files you've modified
+3. `git stash` to stash your modifications
+4. `git checkout TAG_NAME` to use the tagged code
+5. `git stash pop` to attempt to merge your modifications
