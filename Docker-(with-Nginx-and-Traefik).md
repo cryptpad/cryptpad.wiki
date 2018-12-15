@@ -42,7 +42,7 @@ $ docker run -d \
 -v $PWD/data/blobstage:/cryptpad/blobstage \
 -v $PWD/data/pins:/cryptpad/pins \
 -v $PWD/data/tasks:/cryptpad/tasks \
--v $PWD/data/block:/cryptpad/block
+-v $PWD/data/block:/cryptpad/block \
 -p 3000:3000 --name cryptpad xwiki/cryptpad
 ```
 * At this point, you should have a running Cryptpad container listening on port 3000, tied to the host also at 3000. 
