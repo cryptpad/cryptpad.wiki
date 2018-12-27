@@ -207,6 +207,7 @@ services:
       - ./data/blob:/cryptpad/blob:rw
       - ./data/blobstage:/cryptpad/blobstage:rw
       - ./data/tasks:/cryptpad/tasks:rw
+      - ./data/block:/cryptpad/block:rw
     networks:
       - proxy
     expose:
