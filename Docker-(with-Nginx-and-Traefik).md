@@ -437,6 +437,16 @@ define(['/common/application_config_internal.js'], function (AppConfig) {
 
 ```
 
+* However, it should also be noted that for this particular example, beginning with release `2.15.0`, similar and more robust functionality can be achieved by simply setting the following key-value pair:
+
+```
+define(['/common/application_config_internal.js'], function (AppConfig) {
+[...]
+    AppConfig.registeredOnlyTypes =  ['drive', 'pad', 'code', 'slide', 'poll', 'kanban', 'whiteboard', 'file', 'todo', 'contacts'];
+    return AppConfig;
+});
+```
+
 ## Maintenance
 * In order to make sure files and accounts are deleted as expected (e.g., if a file isn't pinned and you have `inactiveTime` set in `config.js`, a user requests to delete their account, etc.) we recommend you set a cronjob that will run the various maintenance scripts on a regular basis. 
 
