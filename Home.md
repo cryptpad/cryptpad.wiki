@@ -4,20 +4,19 @@ This space is available for community curation of tips for a variety of CryptPad
 
 For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org).
 
-## Deploying CryptPad
-* **[Installation guide](Installation-guide) - start here!**
+## For Users
 
-For production environments:
-* [Daemonization](Daemonization)
-* [Reverse proxy](Reverse-proxy)
-* [Content Security Policy](CSP-headers)
-* [Docker](Docker-(with-Nginx-and-Traefik))
+CryptPad offers a [FAQ](https://cryptpad.fr/faq.html#) which might answer your questions.
 
-## Customizing CryptPad
-* [Customizing CryptPad](Customizing)
-* [Developing](Developing)
-* [Translation guide](https://github.com/xwiki-labs/cryptpad/blob/master/customize.dist/translations/README.md)
+See our [overview for users](User-overview) for more in-depth responses.
 
-## Administrating CryptPad
-* [Understanding the database](Understanding-the-database)
+## For Server Administrators
+
+CryptPad must be configured correctly in order to take advantage of all its security features.
+
+We recommend that you read our [overview for administrators](Admin-overview) before offering to host a CryptPad instance for your friends, colleagues, or community.
+
+## For Contributors
+
+Anyone looking to contribute documentation, code, or translations to CryptPad should read our [overview for contributors](Contributor-overview).
 
