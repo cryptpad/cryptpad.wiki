@@ -116,6 +116,8 @@ server {
 
     set $unsafe 0;
     if ($uri = "/pad/inner.html") { set $unsafe 1; }
+    if ($uri = "/sheet/inner.html") { set $unsafe 1; }
+    if ($uri = "/common/onlyoffice/web-apps/apps/spreadsheeteditor/main/index.html") { set $unsafe 1; }
     if ($host != sandbox.example.net) { set $unsafe 0; }
     if ($unsafe) {
         set $scriptSrc "'self' 'unsafe-eval' 'unsafe-inline' cryptad.example.net";
@@ -164,7 +166,7 @@ server {
         try_files $uri =404;
     }
 
-    location ~ ^/(register|login|settings|user|pad|drive|poll|slide|code|whiteboard|file|media|profile|contacts|todo|filepicker|debug|kanban)$ {
+    location ~ ^/(register|login|settings|user|pad|drive|poll|slide|code|whiteboard|file|media|profile|contacts|todo|filepicker|debug|kanban|sheet)$ {
         rewrite ^(.*)$ $1/ redirect;
     }
 
