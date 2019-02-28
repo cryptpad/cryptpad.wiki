@@ -7,9 +7,9 @@ Releases are present on the [`master`](https://github.com/xwiki-labs/cryptpad/tr
 # Running in DEV mode
 Before you do anything, you'll want to make sure you run your instance in DEV mode. This will ensure your browser does not cache any files, allowing you to modify them freely.
 
-To do this, simply export `DEV=1` before starting node:
+To do this, simply start the server using:
 ```
-DEV=1 node server
+npm run dev
 ```
 
 However, **do not enable this switch in production**. CryptPad is built with lots of small JavaScript libraries. To make them load faster, we apply an aggressive caching policy.
