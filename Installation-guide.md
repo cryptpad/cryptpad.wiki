@@ -29,6 +29,7 @@ bower install
 ## Configuration
 Copy the [example configuration](https://github.com/xwiki-labs/cryptpad/blob/master/config/config.example.js):
 ```
+cd $cryptpadpath/config
 cp config.example.js config.js
 ```
 
