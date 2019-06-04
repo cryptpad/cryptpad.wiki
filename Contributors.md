@@ -21,28 +21,49 @@ The list of the current [55 contributors to the CryptPad code is available here]
 
 # Translators
 
-This list might not be complete as it's not including users that contributed prior to the project using weblate. If you would like to be added to this list, do not hesitate to make a pull request.
+If you would like to be added to this list, do not hesitate to make a pull request.
 
-Catalan:
--  Jordi Brunet
-English:
+* English:
 - aaron macsween
 - Yann Flory
-French:	
+* French:	
 - Yann Flory
-German:
+- pbondoer
+- yannicka
+- ProgVal
+- nicolaslemoine
+- blumeva
+* German:
 - Jan	
-Italian:
+- michaelachmann
+- polx
+- ilu33
+- jedie
+- MacLemon
+- b3yond
+* Italian:
 - Alessandro
-Norwegian Bokmål:
+* Norwegian Bokmål:
 - Erik L.
-Romanian:
+* Romanian:
 - Andreea Chirica
 - Ioana Mihoc
-Russian:
+- superniko
+* Russian:
 - Artem
 - Jonathan Swift
 - ktvsk
-Spanish
+* Spanish
 - andres ruz
-	
+- h3ct0rjs
+* Brasilian
+- gustavohmsilva
+* Polish
+- pojebunny
+- mateon1
+* Greek
+- h3ct0rjs
+* Chinese (ZH):
+- jxtsai
+* Catalan:
+-  Jordi Brunet
