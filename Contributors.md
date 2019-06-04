@@ -9,15 +9,23 @@ The list of the current [55 contributors to the CryptPad code is available here]
 
 # Active Contributors
 
-- Aaron Mc Sween, CryptPad project lead, employed by XWiki SAS
-- Yann Flory, CryptPad developer, employed by XWiki SAS
-- Ludovic Dubost, part-time contributor, communication, CEO of XWiki SAS
+- [Aaron Mc Sween](https://github.com/ansuz), CryptPad project lead, employed by XWiki SAS
+- [Yann Flory](https://github.com/yflory), CryptPad developer, employed by XWiki SAS
+- [Ludovic Dubost](https://github.com/ldubost), part-time contributor, communication, CEO of XWiki SAS
 - Clément Désableau, CryptPad intern at XWiki SAS
 
 # Hall of Fame
 
 - [Caleb James De Lisle](https://github.com/cjdelisle), creator of CryptPad at XWiki SAS
 - [Pierre Bondoerffer](https://github.com/pbondoer), intern at XWiki SAS
+
+# Communication Contributors
+
+We are listing the active contributors that help the project get known:
+
+- [Aaron Mc Sween](https://github.com/ansuz), CryptPad project lead, employed by XWiki SAS
+- [Ludovic Dubost](https://github.com/ldubost), part-time contributor, communication, CEO of XWiki SAS
+- [Adrian Nöthlich (Promasu)](https://github.com/promasu)
 
 # Translators
 
