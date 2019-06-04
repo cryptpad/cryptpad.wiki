@@ -23,47 +23,47 @@ The list of the current [55 contributors to the CryptPad code is available here]
 
 If you would like to be added to this list, do not hesitate to make a pull request.
 
-1. English:
-* aaron macsween
-* Yann Flory
-1. French:	
-* Yann Flory
-* pbondoer
-* yannicka
-* ProgVal
-* nicolaslemoine
-* blumeva
-1. German:
-* Jan	
-* michaelachmann
-* polx
-* ilu33
-* jedie
-* MacLemon
-* b3yond
-1. Italian:
-* Alessandro
-1. Norwegian Bokmål:
-* Erik L.
-1. Romanian:
-* Andreea Chirica
-* Ioana Mihoc
-* superniko
-1. Russian:
-* Artem
-* Jonathan Swift
-* ktvsk
-1. Spanish
-* andres ruz
-* h3ct0rjs
-1. Brasilian
-* gustavohmsilva
-1. Polish
-* pojebunny
-* mateon1
-1. Greek
-* h3ct0rjs
-1. Chinese (ZH):
-* jxtsai
-1. Catalan:
-* Jordi Brunet
+- English
+  - aaron macsween
+  - Yann Flory
+- French	
+  - Yann Flory
+  - pbondoer
+  - yannicka
+  - ProgVal
+  - nicolaslemoine
+  - blumeva
+- German
+  - Jan	
+  - michaelachmann
+  - polx
+  - ilu33
+  - jedie
+  - MacLemon
+  - b3yond
+- Italian
+  - Alessandro
+- Norwegian Bokmål
+  - Erik L.
+- Romanian
+  - Andreea Chirica
+  - Ioana Mihoc
+  - superniko
+- Russian
+  - Artem
+  - Jonathan Swift
+  - ktvsk
+- Spanish
+  - andres ruz
+  - h3ct0rjs
+- Brasilian
+  - gustavohmsilva
+- Polish
+  - pojebunny
+  - mateon1
+- Greek
+  - h3ct0rjs
+- Chinese (ZH)
+  - jxtsai
+- Catalan
+  - Jordi Brunet
