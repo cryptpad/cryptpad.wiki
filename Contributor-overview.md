@@ -1,5 +1,6 @@
 
 There are many ways to contribute to CryptPad and help the project. Not only technical users can help !
+You can join the list of current [Contributors](Contributors).
 
 - [Making it known](#making-it-known)
 - [Translate CryptPad in your language](#translate-cryptpad-in-your-language)
