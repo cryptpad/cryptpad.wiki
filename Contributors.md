@@ -3,7 +3,7 @@ CryptPad exists thanks to our developers and contributors. This list has been up
 
 # Financial Contributors
 
-CryptPad would not exist without the help of our [financial contributors](Financials Contributors). A significant part of the development has been made through grants received by XWiki SAS and through subscriptions to the cryptpad.fr instance.
+CryptPad would not exist without the help of our [financial contributors](FinancialsContributors). A significant part of the development has been made through grants received by XWiki SAS and through subscriptions to the cryptpad.fr instance.
 
 The list of the current [55 contributors to the CryptPad code is available here](https://github.com/xwiki-labs/cryptpad/graphs/contributors).
 
