@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation](Installation-guide)
+* [Customizing](Customizing)
 * [Contributing](Contributor-overview)
   * [Contributors](Contributors)
   * [Financial Contributors](Financial-contributors) 
