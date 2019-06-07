@@ -35,12 +35,12 @@ The more recent content is presented first:
 
 ## In English
 
-* [FLOSS Weekly interview of Aaron Mc Sween](https://twit.tv/shows/floss-weekly/episodes/532), CryptPad project lead, June 2019
-* [GPN - CryptPad: practice and theory](https://media.ccc.de/v/gpn19-79-cryptpad-practice-and-theory), Promasu, Aaron Mc Sween, Karlsruhe, May 2019 [Slides)(https://cryptpad.fr/slide/#/2/slide/view/Kb38S6hoFx1BOEpj4VOFf2H+IDJp4xGzMTCocYHSRBQ/)
-* [Who needs to know, Private by Design Collaboration](https://fosdem.org/2019/schedule/event/collab_wntk/), Ludovic Dubost (replacement of Aaron Mc Sween), FOSDEM February 2019, [Slides](https://cryptpad.fr/slide/#/2/slide/view/uxJnCFI3N02fwjHo6ifDzBOPR+KQ-l+xWxos5EudLsI/)
+* [FLOSS Weekly interview of Aaron MacSween](https://twit.tv/shows/floss-weekly/episodes/532), CryptPad project lead, June 2019
+* [GPN - CryptPad: practice and theory](https://media.ccc.de/v/gpn19-79-cryptpad-practice-and-theory), Promasu, Aaron MacSween, Karlsruhe, May 2019 [Slides)(https://cryptpad.fr/slide/#/2/slide/view/Kb38S6hoFx1BOEpj4VOFf2H+IDJp4xGzMTCocYHSRBQ/)
+* [Who needs to know, Private by Design Collaboration](https://fosdem.org/2019/schedule/event/collab_wntk/), Ludovic Dubost (replacement of Aaron MacSween), FOSDEM February 2019, [Slides](https://cryptpad.fr/slide/#/2/slide/view/uxJnCFI3N02fwjHo6ifDzBOPR+KQ-l+xWxos5EudLsI/)
 * Noisebridge 2018, Ludovic Dubost, San Francisco, USA, October 2018 [Slides]((https://cryptpad.fr/slide/#/2/slide/view/x-q5-NdQLY5jBAfM4M5URDJg8DwPOmvZrcfQ3UqigRI/))
 * RMLL 2018, Ludovic Dubost, Strasbourg, Juillet 2019 [Slides](https://cryptpad.fr/slide/#/2/slide/edit/2uEqIWPv--hQFsshK2AZghz9/)
-* [FOSDEM 2018: Cryptpad](https://archive.fosdem.org/2018/schedule/event/cryptpad/), Caleb James De Lisle, , Brussels, Belgium, February 2018
+* [FOSDEM 2018: CryptPad](https://archive.fosdem.org/2018/schedule/event/cryptpad/), Caleb James De Lisle, , Brussels, Belgium, February 2018
 
 ## In French 
 
@@ -52,5 +52,5 @@ The more recent content is presented first:
 # Coming up
 
 * [Pas sage en Seine 2019](https://programme.passageenseine.fr/), Ludovic Dubost, Choisy le Roi, France, June 28th 2019
-* [Pass the Salt](https://2019.pass-the-salt.org/schedule/), Aaron Mc Sween, Lille France, July 1st-3rd, 2019
-* [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron Mc Sween, Orlando USA, July 26-31th 2019
+* [Pass the Salt](https://2019.pass-the-salt.org/schedule/), Aaron MacSween, Lille France, July 1st-3rd, 2019
+* [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron MacSween, Orlando USA, July 26-31th 2019
