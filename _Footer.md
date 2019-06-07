@@ -1,0 +1,1 @@
+CryptPad Wiki - Start using CryptPad on [Cryptpad.fr](https://cryptpad.fr) or [Install it on your own server](Installation)
