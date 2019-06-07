@@ -9,6 +9,8 @@ Open Source project have very little marketing budgets and CryptPad is one of th
 * Relay our own communications from our [Blog](https://blog.cryptpad.fr), from [Mastodon](https://social.weho.st/@cryptpad) or [Twitter](https://twitter.com/cryptpad)
 * Relay the [CryptPad Crowdfunding](https://opencollective.com/cryptpad)
 
+Help also by promoting privacy oriented software and services as well as Free and Open Source software.
+
 # Talks, Presentations or Articles
 
 Present about CryptPad in a conference or in meetups, or invite us to present. Write an article about CryptPad, or help maintain CryptPad entries in directories.
