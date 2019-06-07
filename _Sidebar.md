@@ -3,3 +3,4 @@
 * [Contributing](Contributor-overview)
   * [Contributors](Contributors)
   * [Financial Contributors](Financial-contributors) 
+  * [Communication](Communication)
