@@ -1,3 +1,5 @@
 * [Home](Home)
 * [Installation](Installation-guide)
 * [Contributing](Contributor-overview)
+  * [Contributors](Contributors)
+  * [Financial Contributors](Financial-contributors) 
