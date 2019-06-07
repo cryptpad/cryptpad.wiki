@@ -1,2 +1,3 @@
-* [Installation](Installation)
+* [Home](Home)
+* [Installation](Installation-guide)
 * [Contributing](Contribution-overview)
