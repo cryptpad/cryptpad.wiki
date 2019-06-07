@@ -8,8 +8,6 @@ For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#
 
 CryptPad offers a [FAQ](https://cryptpad.fr/faq.html#) which might answer your questions.
 
-See our [overview for users](User-overview) for more in-depth responses.
-
 ## For Server Administrators
 
 CryptPad must be configured correctly in order to take advantage of all its security features.
