@@ -1,5 +1,5 @@
 
-As mentioned on the [Contributors](Contributors) page, one way to contributing to CryptPad and to privacy tools is to help on promoting it. This section has the objective to help contributors participate to the promotion.
+As mentioned on the [Contributors](Contributor-overview) page, one way to contributing to CryptPad and to privacy tools is to help on promoting it. This section has the objective to help contributors participate to the promotion.
 
 Open Source project have very little marketing budgets and CryptPad is one of them. We spend almost all the money we have to code and improve CryptPad. However open source projects can rely on the community to help making the project known. Here is how you can help
 
