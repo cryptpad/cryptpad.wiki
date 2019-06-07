@@ -21,6 +21,8 @@ The simplest way to help the CryptPad project is to help making it known, and th
 * Relay the [CryptPad Crowdfunding](https://opencollective.com/cryptpad)
 * Present about CryptPad in a conference or meetups, or invite us to present. If you need help contact us on our [#cryptpad matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org).
 
+Continue to [Communication] to help on the promotion of CryptPad and to see our presentations and talks.
+
 # Translate CryptPad in your language
 
 Providing CryptPad is many languages will help its adoption, and this is something we cannot do alone despite the team being international and speaking a few languages. You can help and follow our translation service to make sure every release of CryptPad is fully translated in your preferred language.
