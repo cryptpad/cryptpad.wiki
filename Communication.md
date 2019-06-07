@@ -19,9 +19,7 @@ When presenting about CryptPad do present who you are, your own and your employe
 
 Presentations can be about the CryptPad project from a user or developer stand point or can also be presentations about the importance of privacy which use CryptPad as one of the examples of tools.
 
-We are listing below our latest presentations which contain the most up-to-date information about the project.
-
-//TODO//
+Check the most recent presentation for up to date information about the project.
 
 # People interested in participating to the CryptPad communication 
 
@@ -35,6 +33,24 @@ If you need help contact us on our [#cryptpad matrix channel](https://riot.im/ap
 
 The more recent content is presented first:
 
-* FLOSS Weekly interview of Aaron Mc Sween, CryptPad project lead
+## In English
 
-//This section is incomplete//
+* [FLOSS Weekly interview of Aaron Mc Sween](https://twit.tv/shows/floss-weekly/episodes/532), CryptPad project lead, June 2019
+* [GPN - CryptPad: practice and theory](https://media.ccc.de/v/gpn19-79-cryptpad-practice-and-theory), Promasu, Aaron Mc Sween, Karlsruhe, May 2019 [Slides)(https://cryptpad.fr/slide/#/2/slide/view/Kb38S6hoFx1BOEpj4VOFf2H+IDJp4xGzMTCocYHSRBQ/)
+* [Who needs to know, Private by Design Collaboration](https://fosdem.org/2019/schedule/event/collab_wntk/), Ludovic Dubost (replacement of Aaron Mc Sween), FOSDEM February 2019, [Slides](https://cryptpad.fr/slide/#/2/slide/view/uxJnCFI3N02fwjHo6ifDzBOPR+KQ-l+xWxos5EudLsI/)
+* Noisebridge 2018, Ludovic Dubost, San Francisco, USA, October 2018 [Slides]((https://cryptpad.fr/slide/#/2/slide/view/x-q5-NdQLY5jBAfM4M5URDJg8DwPOmvZrcfQ3UqigRI/))
+* RMLL 2018, Ludovic Dubost, Strasbourg, Juillet 2019 [Slides](https://cryptpad.fr/slide/#/2/slide/edit/2uEqIWPv--hQFsshK2AZghz9/)
+* [FOSDEM 2018: Cryptpad](https://archive.fosdem.org/2018/schedule/event/cryptpad/), Caleb James De Lisle, , Brussels, Belgium, February 2018
+
+## In French 
+
+* [Fund the Code 2019](https://vimeo.com/329527249) Ludovic Dubost, Paris, France, March 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/Wl+F9FNQuFYU80QfYGsYQjFfOXzyuamCSaeReJru8Uo/)
+* Paris Open Source Summit 2018,  Ludovic Dubost, Paris , France, December 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/d9tE0ekARv6YYcDroYIrLQelPpwnUbYNMQnLYHJXpDk/)
+* [Capitole du Libre 2018](https://lhommenumerique.wordpress.com/2018/11/23/video-capitole-du-libre-la-collaboration-avec-le-chiffrement/), Ludovic Dubost, Toulouse, France, November 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/HUJaxog3vrIJpJJ37-kDAecBJN7Y8yblLtjQEYrUSWU/)
+* [Pas sage en seine 2017](https://peertube.social/videos/watch/ebaf9594-907c-4dd5-a6cb-8c49d5527cd1), pbondoer, Choisy le Roi, June 2017, France
+
+# Coming up
+
+* [Pas sage en Seine 2019](https://programme.passageenseine.fr/), Ludovic Dubost, Choisy le Roi, France, June 28th 2019
+* [Pass the Salt](https://2019.pass-the-salt.org/schedule/), Aaron Mc Sween, Lille France, July 1st-3rd, 2019
+* [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron Mc Sween, Orlando USA, July 26-31th 2019
