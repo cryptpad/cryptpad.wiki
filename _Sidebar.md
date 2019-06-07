@@ -5,3 +5,4 @@
   * [Contributors](Contributors)
   * [Financial Contributors](Financial-contributors) 
   * [Communication](Communication)
+  * [Developing](Developing) 
