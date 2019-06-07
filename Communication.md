@@ -26,6 +26,7 @@ Check the most recent presentation for up to date information about the project.
 If you are interested to participate to the CryptPad communication internationally or locally in your country, add yourself to this page and what activities you are volunteering to:
 
 * [Ludovic Dubost](http://github.com/ldubost/), Mastodon: https://framapiaf.org/@ldubost, Presenting in French and English, Social Media, presence on stands
+* [Aaron MacSween](https://github.com/ansuz), Mastodon: https://social.privacytools.io, Presenting in English, Social Media, presence on stands
 
 If you need help contact us on our [#cryptpad matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org). 
 
