@@ -6,8 +6,9 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 For the period March-December 2019 we currently have 61,000.00 Euros of funding which correspond to around 75% of our budget for the 2019 following the previous research projects: 
 
 - we have [received a 50,000 Euros grant](https://blog.cryptpad.fr/2019/05/27/Our-future-is-collaborative/) from the European Community through the [NLNet NGI Zero PET](https://nlnet.nl/PET/) fund to develop CryptPad Teams to build teams features inside CryptPad and improve the security of document sharing.
-- we are receiving donations for CryptPad through the [CryptPad Open-Collective](https://opencollective.com/cryptpad) or directly on [CryptPad.fr](https://accounts.cryptpad.fr/#/donate). We have received 7,000.00 Euros from July 2018 to May 2019.
-- we are selling subscriptions to the [Cryptpad.fr](https://accounts.cryptpad.fr/#/subscribe) instance as well as for partner instances. We have currently sold 4,000.00 Euros of subscriptions up until May 2019.
+- we are receiving donations for CryptPad through the [CryptPad Open-Collective](https://opencollective.com/cryptpad) or directly on [CryptPad.fr](https://accounts.cryptpad.fr/#/donate). We have received 3,000.00 Euros from July 2018 to May 2019.
+- we are selling subscriptions to the [Cryptpad.fr](https://accounts.cryptpad.fr/#/subscribe) instance as well as for partner instances. We have currently sold 4,250.00 Euros of subscriptions up until May 2019.
+- we are expecting at the current rate, around 4,000.00 Euros donations and subscriptions from June to December 2019.
 
 # The role of XWiki SAS
 
