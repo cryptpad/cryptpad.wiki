@@ -45,8 +45,8 @@ On Apache 2.4 via SSL only this Apache config seems to work
     ProxyRequests Off   
 
     # Certificate chain. Note: also add these in Cryptpad config.js as privKeyAndCertFiles value
-    SSLCertificateFile /etc/letsencrypt/live/cryptdrive.tempestas.nl/fullchain.pem
-    SSLCertificateKeyFile /etc/letsencrypt/live/cryptdrive.tempestas.nl/privkey.pem
+    SSLCertificateFile /etc/letsencrypt/live/cryptpad.domain.com/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/cryptpad.domain.com/privkey.pem
     Include /etc/letsencrypt/options-ssl-apache.conf
 
     # This is the "httpSafePort" from the Cryptpad config.js.
