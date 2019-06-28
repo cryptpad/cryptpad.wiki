@@ -23,7 +23,7 @@ Make sure you have loaded mod_proxy_wstunnel.
 </VirtualHost>
 ```
 
-# Apache virtual host file via with domain via SSL
+# Apache virtual host file SSL
 
 On Apache 2.4 via SSL only this Apache config seems to work
 
