@@ -1,6 +1,6 @@
 Starting from the version 3.3.0, Teams are available in CryptPad. They allow users to share content between themselves in a more advanced way than just sharing pads or folders and are dedicated to group of users who work a lot together.
 
-# Features
+## Features
 
 * Each team owns an entire CryptDrive
   * Members can create pads, folders, shared folders and they can upload files to the drive
@@ -13,7 +13,7 @@ Starting from the version 3.3.0, Teams are available in CryptPad. They allow use
   * Admins: can also invite their CryptPad friends to the team, kick members and promote members as "Admin"
   * Owners: can also promote admins as "Owner", change the team name or avatar and delete the team
 
-# Using teams
+## Using teams
 
 * You can create a team by visiting the new "Teams" application in CryptPad
 * Administrators and owners can invite their **CryptPad friends** to the team
@@ -22,13 +22,13 @@ Starting from the version 3.3.0, Teams are available in CryptPad. They allow use
 * Owners can only demote themselves if there is another owner
 * Owners can use the team administration panel to change its name, avatar or to delete the team
 
-# Team storage limit
+## Team storage limit
 
 * By default, a team can only store up to 50 MB of data.
 * Premium users [subscribed to a **standard** or a **team** plan](https://accounts.cryptpad.fr/#/) can use their "extra subscriptions" to increase the storage limit of a team to 5 GB
   * To increase the quota of a team, you need to get the *team public key* from the team administration panel (ask an owner of the team) and use it in the "My subscriptions" page on [accounts.cryptpad.fr](https://accounts.cryptpad.fr/)
 
-# Restrictions
+## Restrictions
 
 * To limit abuse about storage limit, a few restrictions exist about Teams:
   * Only registered users can create or join a team
@@ -36,7 +36,7 @@ Starting from the version 3.3.0, Teams are available in CryptPad. They allow use
   * You can't create a team if you're already Owner of another one
 * These restrictions may change in the future
 
-# Instance administrators
+## Instance administrators
 
 * Administrators can increase the storage limit for teams:
   * Changing the `defaultStorageLimit` value in config.js will now change the limit for user accounts and teams at the same time
