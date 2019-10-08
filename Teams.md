@@ -7,6 +7,7 @@ Starting from the version 3.3.0, Teams are available in CryptPad. They allow use
   * Team have their own storage limit (50 MB by default)
   * **Owned** content (pads, folders, files) created from the team drive is owned by the team.
     * This means it will only count in the team storage limit, and any team member with edit rights can delete the document permanently from the server.
+  * Members can share pads from their CryptDrive with the team and they can copy pads from the team to their own CryptDrive
 * Each team contains a chat available to all its members
 * The members list (roster) of a team contains different access level:
   * Members: can add, delete and edit pads from the team
