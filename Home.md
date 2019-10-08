@@ -7,6 +7,7 @@ For community assistance, join [our Matrix channel](https://riot.im/app/#/room/#
 ## For Users
 
 CryptPad offers a [FAQ](https://cryptpad.fr/faq.html#) which might answer your questions.
+
 To know more about CryptPad Teams, you can read our [Teams overview](Teams).
 
 ## For Server Administrators
