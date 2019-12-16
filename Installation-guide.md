@@ -48,6 +48,42 @@ That's it for basic usage. If you are using CryptPad locally, this is good enoug
 
 ## Going further
 
+### Setting up admin keys
+
+First you need to create an account on your CryptPad instance, and then update the adminKeys setting in config.js (and restart):
+
+In config.js
+
+```
+adminKeys: [
+        //"https://my.awesome.website/user/#/1/cryptpad-user1/YZgXQxKR0Rcb6r6CmxHPdAGLVludrAF2lEnkbx1vVOo=",
+    ],
+```
+
+### Setting up the support tool
+
+Since CryptPad 2.25.0, there is an support mailbox.
+
+To set up your "encrypted support mailbox":
+
+```
+run node ./scripts/generate-admin-keys.js
+````
+
+copy the "public key" and add it to your config.js file like so:
+
+```
+`supportMailboxPublicKey: "BL3kgYBM0HNw5ms8ULWU1wMTb5ePBbxAPjDZKamkuB8=",
+```
+
+* copy the private key and store it in a safe place
+* navigate to the "support" tab in the admin panel and enter the private key
+* share the private key with any other administrators who should be able to read the support tickets
+* restart so that your users receive the public key stored in your configuration file
+
+This will allow them to submit tickets via the support page. If you don't know how to fix the issue and want to open a ticket on our public tracker, include the information submitted along with their ticket
+
+### Opening CryptPad to the Internet
 If you are planning to deploy CryptPad on public internet, you may want to [run CryptPad as a daemon](Daemonization), [put it behind a reverse proxy](Reverse-proxy) and [configure CSP](CSP-headers).
 
 **We also strongly recommend setting up HTTPS. The simplest way to do that is with [certbot](https://certbot.eff.org/).**
@@ -83,8 +119,10 @@ cd /var/www/cryptpad
 rm -rf ./datastore
 ```
 
-## MongoDB
+## Older stuff that should probably be deleted
+
+### MongoDB
 If you are using MongoDB, you will want to [drop the relevant collection](https://docs.mongodb.org/manual/reference/method/db.collection.drop/#db.collection.drop).
 
-## LevelDB
+### LevelDB
 If you use the [LevelDB adaptor](https://github.com/xwiki-labs/cryptpad-level-store), delete the datastore you configured.
