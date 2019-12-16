@@ -62,7 +62,7 @@ adminKeys: [
 
 ### Setting up the support tool
 
-Since CryptPad 2.25.0, there is an support mailbox.
+Since CryptPad 2.25.0, there is a support mailbox, which is accessible to admins only.
 
 To set up your "encrypted support mailbox":
 
@@ -78,7 +78,7 @@ copy the "public key" and add it to your config.js file like so:
 
 * copy the private key and store it in a safe place
 * navigate to the "support" tab in the admin panel and enter the private key
-* share the private key with any other administrators who should be able to read the support tickets
+* share the private key with any other administrators who should be able to read the support tickets (they can add the key in the admin panel)
 * restart so that your users receive the public key stored in your configuration file
 
 This will allow them to submit tickets via the support page. If you don't know how to fix the issue and want to open a ticket on our public tracker, include the information submitted along with their ticket
