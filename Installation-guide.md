@@ -7,7 +7,7 @@ Let's get started!
 ## Pre-requisites
 Before starting, please make sure you have the following installed on your system:
 * git
-* nodejs (we use 6.6.0)
+* nodejs (we use 12.14.0)
   * We recommend using [NVM](https://github.com/creationix/nvm "Node Version Manager")
 * npm
 * bower
@@ -118,11 +118,3 @@ However, in some cases you may not want to clear out your entire installation, f
 cd /var/www/cryptpad
 rm -rf ./datastore
 ```
-
-## Older stuff that should probably be deleted
-
-### MongoDB
-If you are using MongoDB, you will want to [drop the relevant collection](https://docs.mongodb.org/manual/reference/method/db.collection.drop/#db.collection.drop).
-
-### LevelDB
-If you use the [LevelDB adaptor](https://github.com/xwiki-labs/cryptpad-level-store), delete the datastore you configured.
