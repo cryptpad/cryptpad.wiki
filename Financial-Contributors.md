@@ -1,14 +1,20 @@
 
 CryptPad would not be alive without our financial contributors allowing to fund the development of the CryptPad software as an Open Source project. 
 
-# Current Funding
+# 2019 Funding
 
-For the period March-December 2019 we currently have 61,000.00 Euros of funding which correspond to around 75% of our budget for the 2019 following the previous research projects: 
+Thanks to the NLNet fundings and our subscribers we have been able to fund the March-December 2019 period which required around 90K funding. The source of this funding is:
 
-- we have [received a 50,000 Euros grant](https://blog.cryptpad.fr/2019/05/27/Our-future-is-collaborative/) from the European Community through the [NLNet NGI Zero PET](https://nlnet.nl/PET/) fund to develop CryptPad Teams to build teams features inside CryptPad and improve the security of document sharing.
-- we are receiving donations for CryptPad through the [CryptPad Open-Collective](https://opencollective.com/cryptpad) or directly on [CryptPad.fr](https://accounts.cryptpad.fr/#/donate). We have received 3,000.00 Euros from July 2018 to May 2019.
-- we are selling subscriptions to the [Cryptpad.fr](https://accounts.cryptpad.fr/#/subscribe) instance as well as for partner instances. We have currently sold 4,250.00 Euros of subscriptions up until May 2019.
-- we are expecting at the current rate, around 4,000.00 Euros donations and subscriptions from June to December 2019.
+- we have [received a second 50,000 Euros grant](https://opencollective.com/cryptpad/updates/funding-news-february-2020) from the European Community through the [NLNet NGI Zero PET](https://nlnet.nl/PET/) fund to improve CryptPad for our Community.
+- The [first 50,000 Euros grant](https://blog.cryptpad.fr/2019/05/27/Our-future-is-collaborative/) was to develop CryptPad Teams to build teams features inside CryptPad and improve the security of document sharing. 
+- we are receiving donations for CryptPad through the [CryptPad Open-Collective](https://opencollective.com/cryptpad) or directly on [CryptPad.fr](https://accounts.cryptpad.fr/#/donate). We have received 4,700.00 Euros from July 2018 to December 2019.
+- we are selling subscriptions to the [Cryptpad.fr](https://accounts.cryptpad.fr/#/subscribe) instance. We have currently sold 9,800.00 Euros of subscriptions in two years up until December 2019.
+# 2020 Funding 
+
+We are starting the year with 25K from the second NLNet funding and expect between 15K to 20K of subscriptions and donations. The spending budget is 150K for 2020 is significantly higher as we now have a full year to fund.
+
+- we are expecting at the current growth rate, around 15,000.00 to 20,000.00 Euros donations and subscriptions in 2020. We hope our subscribers and donators will help us get more funding allowing us to reach independence from grants.
+- we have already candidated for additional grants, which we are awaiting the results, and are looking for additional sources.
 
 # The role of XWiki SAS
 
@@ -28,8 +34,9 @@ We would like to particularly mention the higher amount donations through Open-C
 
 - C3-Wien: the C3Wien is running their own instance and has contributed 800 Euros to CryptPad development.
 - Astar Security: Astar is using the CryptPad Docker install with their clients and has contributed 416 Euros to CryptPad development.
+- DSCON GMbh is currently donating 100 Euros per month to the project
 - We have received a 500 Euros donation to fund development of the password prompt feature in 2018
-- We have currently received from 5 individuals more than 100 Euros donations on Open-Collective (Jennifer Bachman, Julien Gomez Dias, Daniele Gagliardi, Michael Goelzer, Matthieu Herrb).
+- We have currently received from 6 individuals more than 100 Euros donations on Open-Collective (Jennifer Bachman, Julien Gomez Dias, Daniele Gagliardi, Michael Goelzer, Fig Amarole, Matthieu Herrb).
 
 These donations make a difference and are helping building a more privacy friendly web.
 
