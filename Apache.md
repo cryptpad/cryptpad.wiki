@@ -60,8 +60,8 @@ On Apache 2.4 via SSL only this Apache config seems to work
     # Catch websocket requests. Change this to value of your websocketPath in Cryptpad config.js
     RewriteCond %{REQUEST_URI}  ^/cryptpad_websocket     [NC]
 
-    # Rewrite to secure websocket. Port number should be value of httpPort in Cryptpad config.js 
-    RewriteRule /(.*)           wss://localhost:3000/$1  [P]
+    # Rewrite to websocket. Port number should be value of httpPort in Cryptpad config.js 
+    RewriteRule /(.*)           ws://localhost:3000/$1  [P]
 
     ErrorLog ${APACHE_LOG_DIR}/error.log
     CustomLog ${APACHE_LOG_DIR}/access.log combined
