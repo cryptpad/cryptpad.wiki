@@ -129,7 +129,7 @@ define(['/common/application_config_internal.js'], function (AppConfig) {
 #!/bin/sh
 cd /opt/cryptpad
 docker exec container_name node expire-channels.js
-docker exec container_name node delete-inactive.js
+docker exec container_name node evict-inactive.js
 docker exec container_name node check-account-deletion.js
 ```
 
