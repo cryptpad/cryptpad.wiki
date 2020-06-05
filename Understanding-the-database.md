@@ -46,11 +46,13 @@ To extract the channel id of a pad you have open, you can run this snippet:
 
 ```
 require([
-    "/common/common-hash.js",
-    "/common/common-util.js"
-], function (Hash, Util) {
-    var data = Hash.parsePadUrl(window.location.href);
-    console.log(Util.base64ToHex(data.hashData.channel));
+    "/common/common-hash.js"
+], function (Hash) {
+    var url = window.location.href;
+    var password = "";
+    var parsed = Hash.parsePadUrl(url);
+    var secret = Hash.getSecrets(parsed.type, parsed.hash, password);
+    console.log(secret.channel);
 });
 ```
 
