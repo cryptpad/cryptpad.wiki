@@ -5,16 +5,37 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 
 Thanks to the NLNet fundings and our subscribers we have been able to fund the March-December 2019 period which required around 90K funding. The source of this funding is:
 
-- we have [received a second 50,000 Euros grant](https://opencollective.com/cryptpad/updates/funding-news-february-2020) from the European Community through the [NLNet NGI Zero PET](https://nlnet.nl/PET/) fund to improve CryptPad for our Community.
+- we have [received a second 50,000 Euros grant](https://opencollective.com/cryptpad/updates/funding-news-february-2020) from the European Community through the [NLNet NGI Zero PET](https://nlnet.nl/PET/) fund to improve CryptPad for our Community. We have assigned half this second NLNet project on the 2019 budget.
 - The [first 50,000 Euros grant](https://blog.cryptpad.fr/2019/05/27/Our-future-is-collaborative/) was to develop CryptPad Teams to build teams features inside CryptPad and improve the security of document sharing. 
 - we are receiving donations for CryptPad through the [CryptPad Open-Collective](https://opencollective.com/cryptpad) or directly on [CryptPad.fr](https://accounts.cryptpad.fr/#/donate). We have received 4,700.00 Euros from July 2018 to December 2019.
 - we are selling subscriptions to the [Cryptpad.fr](https://accounts.cryptpad.fr/#/subscribe) instance. We have currently sold 9,800.00 Euros of subscriptions in two years up until December 2019.
+
+This funding allows to pay for our team of 2 employees with the help also of the french "Crédit Impôt Recherche" and the remaining funding from the BPI France project "OpenPAAS NG" which ended in March 2019.
+
 # 2020 Funding 
 
-We are starting the year with 25K from the second NLNet funding and expect between 15K to 20K of subscriptions and donations. The spending budget is 150K for 2020 is significantly higher as we now have a full year to fund.
+We are happy to have been able to secure our 2020 funding budget in April 2020. We needed 142K funding to be able to secure this budget.
 
-- we are expecting at the current growth rate, around 15,000.00 to 20,000.00 Euros donations and subscriptions in 2020. We hope our subscribers and donators will help us get more funding allowing us to reach independence from grants.
-- we have already candidated for additional grants, which we are awaiting the results, and are looking for additional sources.
+- We have been starting the year with 25K from the second NLNet PET Zero funding "CryptPad communities"
+- We have been happy also to have our project "CryptPad SMC" (Secure Mobile Communication) been accepted by NGI Trust with a 75K funding for this project
+- We have also received a funding of 9,1K from the MOSS program from the Mozilla Foundation after our pitch at FOSDEM
+- Finally we are now expecting over 25K of revenue from subscriptions to CryptPad.fr and from donation on OpenCollective, which is higher that what we initially expected.
+- A third NLNet PET Zero project "CryptPad Dialogue" has also been accepted for 50k funding, from which 8k will be assigned in 2020.
+
+This brings our total funding for 2020 to 142KEuros
+
+This funding allows to pay for our team of 3 employees with the help also of the french "Crédit Impôt Recherche" for which we also have a special grant as one of our employees is a PHD graduate from this year.
+ 
+# 2021 Funding
+
+As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 150kEuros of budget.
+
+We are already expecting:
+
+- 42K from the NLNet Dialogue project
+- 25k of CryptPad.fr subscriptions and donations from Open Collective if we have the same level of subscriptions and donations as in 2020.
+
+This requires still between around 90k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
 
 # The role of XWiki SAS
 
