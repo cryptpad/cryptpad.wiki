@@ -20,3 +20,6 @@ Please see [this pad](https://cryptpad.fr/pad/#/1/view/+w1PikU0S3W8FjL1xgMmYA/wC
 
 ## Traefik
 Please refer to this [Docker guide](https://github.com/xwiki-labs/cryptpad/wiki/Docker-(with-Nginx-and-Traefik)) for an example of how to properly configure Traefik to work with Cryptpad (including the sandbox subdomain).
+
+## Lighttpd
+Please refer to this [wiki page](https://github.com/xwiki-labs/cryptpad/wiki/Lighttpd) for an example of how to serve CryptPad with Lighttpd.
