@@ -6,3 +6,4 @@
   * [Financial Contributors](Financial-contributors) 
   * [Communication](Communication)
   * [Developing](Developing) 
+* [Public Instances](Public-instances)
