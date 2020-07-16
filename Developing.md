@@ -1,7 +1,5 @@
 If you would like to contribute to CryptPad, that's great! Here is everything you need to know to get you started.
 
-**Before you make a pull request, please make sure you have read and signed the [Commons Management Agreement](https://www.clahub.com/agreements/cjdelisle/cryptpad).**
-
 Releases are present on the [`master`](https://github.com/xwiki-labs/cryptpad/tree/master) branch, whereas development occurs mainly on the [`staging`](https://github.com/xwiki-labs/cryptpad/tree/staging) branch.
 
 # Running in DEV mode
