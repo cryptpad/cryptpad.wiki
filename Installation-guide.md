@@ -1,6 +1,6 @@
 Hello! This is the installation guide for CryptPad. Feel free to edit, add, or contribute if you feel anything is missing!
 
-If you see anything that's missing, feel free to contribute and help us improve the documentation
+If you see anything that's missing, feel free to contribute and help us improve the documentation.
 Let's get started!
 
 # Installing CryptPad
