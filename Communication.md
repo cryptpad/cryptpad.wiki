@@ -23,6 +23,10 @@ Presentations can be about the CryptPad project from a user or developer stand p
 
 Check the most recent presentation for up to date information about the project.
 
+# Peertube Channel
+
+We have a [CryptPad channel](https://peertube.xwiki.com/accounts/cryptpad/video-channels) on the XWiki Peertube instance.
+
 # People interested in participating to the CryptPad communication 
 
 If you are interested to participate to the CryptPad communication internationally or locally in your country, add yourself to this page and what activities you are volunteering to:
@@ -38,6 +42,12 @@ The more recent content is presented first:
 
 ## In English
 
+* [XWiki - State of the Source 2020 - How we went from enabling sharing information to protecting it](https://peertube.xwiki.com/videos/watch/ee38abf9-cb02-48ac-acf4-a79a7ae0a00c), includes the story of CryptPad, Ludovic Dubost, Remote Conference, September 10th 2020
+* CryptPad - The Encrypted Collaboration Suite at Congreso esLibre 2020, Spain, link not yet available, Remote Conference, Ludovic Dubost, September 18th 2020
+* [Conf42 - CryptPad - The Encrypted Collaboration Suite](https://peertube.xwiki.com/videos/watch/9c4f7bc1-e479-4e73-bd2a-ef03ecc0aea1), Ludovic Dubost, Remote Conference, June 2020
+* [FOSDEM 2020 - Encrypt your collaboration with CryptPad - Real demo](https://peertube.xwiki.com/videos/watch/bbab2a63-d658-4cfc-9c6d-f763aff455e1), Ludovic Dubost, Brussels, Belgium, February 2020
+* [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron MacSween, Orlando USA, July 26-31th 2019
+* [Pass the Salt](https://2019.pass-the-salt.org/schedule/), Aaron MacSween, Lille France, July 1st-3rd, 2019
 * [FLOSS Weekly interview of Aaron MacSween](https://twit.tv/shows/floss-weekly/episodes/532), CryptPad project lead, June 2019
 * [GPN - CryptPad: practice and theory](https://media.ccc.de/v/gpn19-79-cryptpad-practice-and-theory), Promasu, Aaron MacSween, Karlsruhe, May 2019 [Slides](https://cryptpad.fr/slide/#/2/slide/view/Kb38S6hoFx1BOEpj4VOFf2H+IDJp4xGzMTCocYHSRBQ/)
 * [Who needs to know, Private by Design Collaboration](https://fosdem.org/2019/schedule/event/collab_wntk/), Ludovic Dubost (replacement of Aaron MacSween), FOSDEM February 2019, [Slides](https://cryptpad.fr/slide/#/2/slide/view/uxJnCFI3N02fwjHo6ifDzBOPR+KQ-l+xWxos5EudLsI/)
@@ -47,13 +57,9 @@ The more recent content is presented first:
 
 ## In French 
 
+* [Capitole du Libre 2019](https://peertube.xwiki.com/videos/watch/692206d3-9799-47c3-b357-5a3d48c6422c), CryptPad - une plateforme 100% chiffrée, Ludovic Dubost, Toulouse, France, December 2019
+* [Pas sage en Seine 2019](https://programme.passageenseine.fr/), Ludovic Dubost, Choisy le Roi, France, June 28th 2019
 * [Fund the Code 2019](https://vimeo.com/329527249) Ludovic Dubost, Paris, France, March 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/Wl+F9FNQuFYU80QfYGsYQjFfOXzyuamCSaeReJru8Uo/)
 * Paris Open Source Summit 2018,  Ludovic Dubost, Paris , France, December 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/d9tE0ekARv6YYcDroYIrLQelPpwnUbYNMQnLYHJXpDk/)
 * [Capitole du Libre 2018](https://lhommenumerique.wordpress.com/2018/11/23/video-capitole-du-libre-la-collaboration-avec-le-chiffrement/), Ludovic Dubost, Toulouse, France, November 2018 [Slides](https://cryptpad.fr/slide/#/2/slide/view/HUJaxog3vrIJpJJ37-kDAecBJN7Y8yblLtjQEYrUSWU/)
 * [Pas sage en seine 2017](https://peertube.social/videos/watch/ebaf9594-907c-4dd5-a6cb-8c49d5527cd1), pbondoer, Choisy le Roi, June 2017, France
-
-# Coming up
-
-* [Pas sage en Seine 2019](https://programme.passageenseine.fr/), Ludovic Dubost, Choisy le Roi, France, June 28th 2019
-* [Pass the Salt](https://2019.pass-the-salt.org/schedule/), Aaron MacSween, Lille France, July 1st-3rd, 2019
-* [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron MacSween, Orlando USA, July 26-31th 2019
