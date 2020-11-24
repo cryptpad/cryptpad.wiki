@@ -78,8 +78,10 @@ We also would like to build in the software more features allowing users to trus
 
 If you don't have enough time or skills to contribute, you can still help by contributing financially to CryptPad:
 
-* [Take a subscription on Cryptpad.fr](https://account.cryptpad.fr), or on another instance (the CryptPad team propose a revenue sharing to instance owners),
+* [Take a subscription on Cryptpad.fr](https://account.cryptpad.fr),
 * [Participate to our Open-Collective](https://opencollective.com/cryptpad),
 * If you are a larger organisation, sponsor a feature, or take a support contract for an on-site instance (contact us on our [#cryptpad matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org))
+
+Note to instance owners: we use to have a revenue sharing system for subscriptions on self-hosted instances. We have discontinued this possibility at this point. However if you are an instance owner and are interested in such a system we would still be interested to hear from you. In the future we might be interested to restore such a revenue sharing model with large instance owners.
 
 We will soon publish a page with the key financial contributions to the CryptPad project. For now you can find part of our contributors on [Open-Collective](https://opencollective.com/cryptpad) and also regular statuses about our funding on [the CryptPad blog](https://blog.cryptpad.fr/tags/funding/).
