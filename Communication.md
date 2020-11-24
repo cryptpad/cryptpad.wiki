@@ -42,8 +42,8 @@ The more recent content is presented first:
 
 ## In English
 
-* [XWiki - State of the Source 2020 - How we went from enabling sharing information to protecting it](https://peertube.xwiki.com/videos/watch/ee38abf9-cb02-48ac-acf4-a79a7ae0a00c), includes the story of CryptPad, Ludovic Dubost, Remote Conference, September 10th 2020
 * CryptPad - The Encrypted Collaboration Suite at Congreso esLibre 2020, Spain, link not yet available, Remote Conference, Ludovic Dubost, September 18th 2020
+* [XWiki - State of the Source 2020 - How we went from enabling sharing information to protecting it](https://peertube.xwiki.com/videos/watch/ee38abf9-cb02-48ac-acf4-a79a7ae0a00c), includes the story of CryptPad, Ludovic Dubost, Remote Conference, September 10th 2020
 * [Conf42 - CryptPad - The Encrypted Collaboration Suite](https://peertube.xwiki.com/videos/watch/9c4f7bc1-e479-4e73-bd2a-ef03ecc0aea1), Ludovic Dubost, Remote Conference, June 2020
 * [FOSDEM 2020 - Encrypt your collaboration with CryptPad - Real demo](https://peertube.xwiki.com/videos/watch/bbab2a63-d658-4cfc-9c6d-f763aff455e1), Ludovic Dubost, Brussels, Belgium, February 2020
 * [HCI-CPT](http://2019.hci.international/hci-cpt), Aaron MacSween, Orlando USA, July 26-31th 2019
