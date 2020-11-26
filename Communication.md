@@ -1,27 +1,22 @@
 
-As mentioned on the [Contributors](Contributor-overview) page, one way to contributing to CryptPad and to privacy tools is to help on promoting it. This section has the objective to help contributors participate to the promotion.
+The simplest way to help CryptPad is to communicate about the project. As an Open Source project, CryptPad has very little budget to spare for marketing. We rely on the community to promote the service, for example by:
 
-Open Source project have very little marketing budgets and CryptPad is one of them. We spend almost all the money we have to code and improve CryptPad. However open source projects can rely on the community to help making the project known. Here is how you can help
-
-# Promoting on social media
-
-* Post about it on Mastodon (our preferred network) or on any other social network
-* Relay our own communications from our [Blog](https://blog.cryptpad.fr), from [Mastodon](https://social.weho.st/@cryptpad) or [Twitter](https://twitter.com/cryptpad)
-* Relay the [CryptPad Crowdfunding](https://opencollective.com/cryptpad)
-
-Help also by promoting privacy oriented software and services as well as Free and Open Source software.
+- Using CrytpPad and demonstrating it to friends and colleagues, highlighting why privacy is important.
+- Posting about CryptPad on social media.
+- Following and relaying our own communications from our [Blog](https://blog.cryptpad.fr/), from [Mastodon](https://social.weho.st/@cryptpad) or [Twitter](https://twitter.com/cryptpad).
+- Relaying the [CryptPad Crowdfunding](https://opencollective.com/cryptpad).
+- Helping to maintain CryptPad entries in directories.
+- Presenting CryptPad in conferences or meetups, or inviting the team to present (see below).
 
 # Talks, Presentations or Articles
 
-Present about CryptPad in a conference or in meetups, or invite us to present. Write an article about CryptPad, or help maintain CryptPad entries in directories.
-
 We welcome anybody doing presentations or articles about CryptPad, using their own style, as long as the information provided is accurate. 
 
-When presenting about CryptPad do present who you are, your own and your employer's relation to the CryptPad project (internal or external to the project, user, developer, amount of involvement in the community, etc..).
+When presenting CryptPad, do mention who you are and your relation to the CryptPad project (internal or external to the project, user, developer, amount of involvement in the community, etc..).
 
-Presentations can be about the CryptPad project from a user or developer stand point or can also be presentations about the importance of privacy which use CryptPad as one of the examples of tools.
+Presentations can be about CryptPad from a user or developer stand point or about the importance of privacy more generally using CryptPad as an example.
 
-Check the most recent presentation for up to date information about the project.
+Check the most recent presentations below for up to date information about the project.
 
 # Peertube Channel
 
