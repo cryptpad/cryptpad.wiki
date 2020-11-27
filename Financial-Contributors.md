@@ -19,8 +19,8 @@ We are happy to have been able to secure our 2020 funding budget in April 2020. 
 - We have been starting the year with 25K from the second NLNet PET Zero funding "CryptPad communities"
 - We have been happy also to have our project "CryptPad SMC" (Secure Mobile Communication) been accepted by NGI Trust with a 75K funding for this project
 - We have also received a funding of 9,1K from the MOSS program from the Mozilla Foundation after our pitch at FOSDEM
-- Finally we are now expecting over 25K of revenue from subscriptions to CryptPad.fr and from donation on OpenCollective, which is higher that what we initially expected.
-- A third NLNet PET Zero project "CryptPad Dialogue" has also been accepted for 50k funding, from which 8k will be assigned in 2020.
+- Finally we are now expecting over 30K of revenue from subscriptions to CryptPad.fr and from donation on OpenCollective, which is higher that what we initially expected.
+- A third NLNet PET Zero project "CryptPad Dialogue" has also been accepted for 50k funding, from which 3k will be assigned in 2020.
 
 This brings our total funding for 2020 to 142KEuros
 
@@ -28,14 +28,14 @@ This funding allows to pay for our team of 3 employees with the help also of the
  
 # 2021 Funding
 
-As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 150kEuros of budget.
+As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 150kEuros-170kEuros of budget.
 
 We are already expecting:
 
-- 42K from the NLNet Dialogue project
-- 25k of CryptPad.fr subscriptions and donations from Open Collective if we have the same level of subscriptions and donations as in 2020.
+- 47K from the NLNet Dialogue project
+- 60k of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donatinos and factor in some growth
 
-This requires still between around 90k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
+This requires still between around 43k-67k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
 
 # The role of XWiki SAS
 
