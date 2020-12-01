@@ -38,6 +38,7 @@ The more recent content is presented first:
 ## In English
 
 * [Aaron MacSween AMA on r/privacy](https://www.reddit.com/r/privacy/comments/k1uonq/im_aaron_macsween_project_lead_for_cryptpad_the/) with many questions answered on CryptPad on November 27th 2020 on reddit.com
+* [Imagine Google Docs but without the spyware with Aaron MacSween](https://www.jamesmullarkey.com/2020/11/imagine-google-docs-but-without-the-spyware-with-aaron-macsween/), We Don't Stream podcast, November 26th 2020
 * [CryptPad - The Encrypted Collaboration Suite at Congreso esLibre 2020](https://peertube.xwiki.com/videos/watch/019829b0-908c-48dd-88a4-6e9799b986f9), Spain, Virtual Conference, Ludovic Dubost, September 18th 2020
 * [XWiki - State of the Source 2020 - How we went from enabling sharing information to protecting it](https://peertube.xwiki.com/videos/watch/ee38abf9-cb02-48ac-acf4-a79a7ae0a00c), includes the story of CryptPad, Ludovic Dubost, Remote Conference, September 10th 2020
 * [Conf42 - CryptPad - The Encrypted Collaboration Suite](https://peertube.xwiki.com/videos/watch/9c4f7bc1-e479-4e73-bd2a-ef03ecc0aea1), Ludovic Dubost, Remote Conference, June 2020
