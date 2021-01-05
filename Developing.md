@@ -1,6 +1,6 @@
 If you would like to contribute to CryptPad, that's great! Here is everything you need to know to get you started.
 
-Releases are present on the [`main`](https://github.com/xwiki-labs/cryptpad/tree/master) branch, whereas development occurs mainly on the [`staging`](https://github.com/xwiki-labs/cryptpad/tree/staging) branch. **Pull requests should be made against `soon`**.
+Releases are present on the [`main`](https://github.com/xwiki-labs/cryptpad/tree/main) branch, whereas development occurs mainly on the [`staging`](https://github.com/xwiki-labs/cryptpad/tree/staging) branch. **Pull requests should be made against `soon`**.
 
 # Running in DEV mode
 Before you do anything, you'll want to make sure you run your instance in DEV mode. This will ensure your browser does not cache any files, allowing you to modify them freely.
@@ -13,7 +13,7 @@ npm run dev
 However, **do not enable this switch in production**. CryptPad is built with lots of small JavaScript libraries. To make them load faster, we apply an aggressive caching policy.
 
 # Translating CryptPad
-CryptPad is capable of running in multiple languages. If you would like to contribute, please see the [Translation guide](https://github.com/xwiki-labs/cryptpad/blob/master/customize.dist/translations/README.md).
+CryptPad is capable of running in multiple languages. If you would like to contribute, please see the [Translation guide](https://github.com/xwiki-labs/cryptpad/blob/main/customize.dist/translations/README.md).
 
 # Executing tests
 CryptPad comes with some tests you can run. Simply navigate to [`http://localhost:3000/assert/`](http://localhost:3000/assert/) replacing `localhost` with where your server is running and `3000` with the port you are running on.
