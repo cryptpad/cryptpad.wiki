@@ -28,14 +28,14 @@ This funding allows to pay for our team of 3 employees with the help also of the
  
 # 2021 Funding
 
-As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 150kEuros-170kEuros of budget.
+As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 160kEuros-180kEuros of budget.
 
 We are already expecting:
 
 - 47K from the NLNet Dialogue project
-- 60k of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donatinos and factor in some growth
+- 60k of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donations and factor in some growth
 
-This requires still between around 43k-67k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
+This requires still between around 53k-73k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
 
 # The role of XWiki SAS
 
