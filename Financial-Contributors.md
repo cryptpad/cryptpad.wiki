@@ -62,11 +62,12 @@ The donators on Open Collective are listed on the [Contributors page](https://op
 
 We would like to particularly mention the higher amount donations through Open-Collective and directly:
 
-- C3-Wien: the C3Wien is running their own instance and has contributed 1300 Euros to CryptPad development.
-- Astar Security: Astar is using the CryptPad Docker install with their clients and has contributed 416 Euros to CryptPad development.
-- DSCON GMbh is currently donating 100 Euros per month to the project
+- C3-Wien: the C3Wien is running their own instance and has contributed 1300 Euros to CryptPad development since 2019.
+- Astar Security: Astar is using the CryptPad Docker install with their clients and has contributed 416 Euros to CryptPad development in 2019.
+- DSCON GMbh is currently donating 100 Euros per month to the project.
+- Tegonal GMBH donated 450 Euros in 2020.
 - We have received a 500 Euros donation to fund development of the password prompt feature in 2018
-- We have currently received from 6 individuals more than 100 Euros donations on Open-Collective (Jennifer Bachman, Julien Gomez Dias, Daniele Gagliardi, Michael Goelzer, Fig Amarole, Matthieu Herrb).
+- We have currently received from 19 individuals more than 100 Euros donations on Open-Collective (including Jennifer Bachman, Julien Gomez Dias, Daniele Gagliardi, Michael Goelzer, Fig Amarole, Matthieu Herrb).
 
 These donations make a difference and are helping building a more privacy friendly web.
 
