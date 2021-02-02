@@ -50,13 +50,13 @@ That's it for basic usage. If you are using CryptPad locally, this is good enoug
 
 ### Setting up admin keys
 
-First you need to create an account on your CryptPad instance, and then update the adminKeys setting in config.js (and restart):
+First you need to create an account on your CryptPad instance, and then update the adminKeys setting in config.js (and restart). Fill in your 'public signing key' which can be found in your profile:
 
 In config.js
 
 ```
 adminKeys: [
-        //"https://my.awesome.website/user/#/1/cryptpad-user1/YZgXQxKR0Rcb6r6CmxHPdAGLVludrAF2lEnkbx1vVOo=",
+        "[myAwesomeName@main.cryptpad.org/asdbca23s3kajh$234098dalkjas79mnxcas=]",
     ],
 ```
 
