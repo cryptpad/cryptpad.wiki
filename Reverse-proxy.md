@@ -1,25 +1,17 @@
-In production, you will probably want to run CryptPad with a reverse proxy in front to handle requests.
+CryptPad's application server serves static assets (HTML, Javascript, CSS, etc.) and also handles active connections via a websocket server. This basic configuration is designed to be very easy to configure for the purpose of local development, but it does not protect traffic with SSL or handle many concurrent users particularly well.
+
+In a production environment we recommend that you use NGINX for the following reasons:
+
+1. Protect traffic with SSL (so your users can reach your instance via HTTPS)
+2. Scale to many more users by serving static content with a more scalable webserver instead of the single-threaded NodeJS webserver that is built-in
+3. Allow the application server to focus exclusively on handling websocket connections
 
 > **WARNING**: CryptPad cannot run in a subfolder. Make sure you configure your server to access it through the root domain or a subdomain.
-
-We use [nginx](https://nginx.org), but you can use any similarly capable proxy software.
-
-## nginx
-[Example configuration](https://github.com/xwiki-labs/cryptpad/blob/main/docs/example.nginx.conf)
 
 Note that the version of Nginx distributed by your operating system may not support websockets.
 We recommend at least version `1.10.3`.
 
-## Apache
-[Example configuration](https://github.com/xwiki-labs/cryptpad/wiki/Apache)
+We provide [an example NGINX config file](https://github.com/xwiki-labs/cryptpad/blob/main/docs/example.nginx.conf), however, please note that while we do our best to provide a working example **it is provided AS-IS, WITHOUT ANY WARRANTY**.
 
-See [#130](https://github.com/xwiki-labs/cryptpad/issues/130) for the discussion
+The development team is available to provide paid support contracts on a contractual basis (see our [organizational plans](https://cryptpad.fr/accounts/#org) for an idea of our prices), otherwise, requests for assistance can be directed to the community in our Matrix/IRC channel.
 
-## HAProxy
-Please see [this pad](https://cryptpad.fr/pad/#/1/view/+w1PikU0S3W8FjL1xgMmYA/wC9fuWYiCRKdsurFLwsRtDyi28dbQUZ-kr7bYOmMQf0/)
-
-## Traefik
-Please refer to this [Docker guide](https://github.com/xwiki-labs/cryptpad/wiki/Docker-(with-Nginx-and-Traefik)) for an example of how to properly configure Traefik to work with Cryptpad (including the sandbox subdomain).
-
-## Lighttpd
-Please refer to this [wiki page](https://github.com/xwiki-labs/cryptpad/wiki/Lighttpd) for an example of how to serve CryptPad with Lighttpd.
