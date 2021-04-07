@@ -5,7 +5,7 @@ For production environments:
 * [Daemonization](Daemonization)
 * [Reverse proxy](Reverse-proxy)
 * [Content Security Policy](CSP-headers)
-* [Docker](Docker-(with-Nginx-and-Traefik))
+* Docker is not officially supported. The community-maintained repository is located at [xwiki-labs/cryptpad-docker](https://github.com/xwiki-labs/cryptpad-docker)
 
 ## Customizing CryptPad
 
