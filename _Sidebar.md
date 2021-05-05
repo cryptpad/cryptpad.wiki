@@ -1,8 +1,6 @@
 * [Home](Home)
 * [Installation](Installation-guide)
-* [Customizing](Customizing)
 * [Contributors](Contributors)
   * [Financial Contributors](Financial-contributors) 
 * [Communication](Communication)
-* [Developing](Developing) 
 * [Public Instances](Public-instances)

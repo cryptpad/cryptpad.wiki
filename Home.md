@@ -14,10 +14,14 @@ There are many ways to contribute to CryptPad. They include making the project k
 
 See also the [list of past and present contributors](Contributors).
 
+## For Developers
+
+For information about how CryptPad works and how to modify the source code please see the [Developer Guide](https://docs.cryptpad.fr/en/dev_guide/index.html).
+
+To install a local instance for development, please see [these instructions](https://docs.cryptpad.fr/en/dev_guide/setup.html).
+
 ## For Server Administrators
 
 CryptPad must be configured correctly in order to take advantage of all its security features.
 
-We recommend that you read our [overview for administrators](Admin-overview) before offering to host a CryptPad instance for your friends, colleagues, or community.
-
-
+Please read the [Administrator Guide](https://docs.cryptpad.fr/en/admin_guide/index.html) for all details about installing a production instance of CryptPad.
