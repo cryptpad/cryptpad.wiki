@@ -9,7 +9,7 @@ The list of the current [55 contributors to the CryptPad code is available here]
 
 # Active Contributors
 
-- [Aaron Mc Sween](https://github.com/ansuz), CryptPad project lead, employed by XWiki SAS
+- [Aaron MacSween](https://github.com/ansuz), CryptPad project lead, employed by XWiki SAS
 - [Yann Flory](https://github.com/yflory), CryptPad developer, employed by XWiki SAS
 - [David Benque](https://github.com/davidbenque), CryptPad designer, employed by XWiki SAS
 - [Ludovic Dubost](https://github.com/ldubost), part-time contributor, communication, CEO of XWiki SAS
@@ -70,7 +70,7 @@ If you would like to be added to this list, do not hesitate to make a pull reque
 - Spanish
   - andres ruz
   - h3ct0rjs
-- Brasilian
+- Portuguese
   - gustavohmsilva
 - Polish
   - pojebunny
