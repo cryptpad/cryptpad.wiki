@@ -3,23 +3,29 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 
 # Summary of the CryptPad funding
 
-| Year	| Spending  (without Crédit Impôt Recherche) incl. previous year deficit | Extra PHD Crédit Impôt Recherche (40k per year for 2020-2022) | Project Funding | Subscriptions | Donations |Total Funding | Final Balance |
+| Year	| Spending  (without Crédit Impôt Recherche) | Extra PHD Crédit Impôt Recherche (40k per year for 2020-2022) | Project Funding | Subscriptions | Donations |Total Funding | Final Balance | Cumulative Balance
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2019 (March to December) | 92k | 75k | | 10k | 5k | 90k | -1k |
-| 2020 | 180k | 40k | 109k | 20k | 9k | 178k | -2k |
-| 2021 | 206k | 40k | 125k To find: 75k	| 35k Growth: 15k | 15k Growth: 15k | 215k | +9k
+| 2019 (March to December) | 92k | 75k | | 10k | 4.5k | 89.5k | -2.5k | -2.5k 
+| 2020 | 145k | 40k | 109k | 20k | 8.5k | 177.5k | -8k | -10.5k |
+| 2021 | 227.5k | 40k | 150k | 35k | 15k | 240k | +12.5k | +2k
+| 2022 | 206k | 35k | To find: 100k | Grow to 45k | Grow 25k | 205k | -1k | +1k
+
+# 2022 Funding
+
+While we expect a growth of subscription and donations in 2022 (70k+), at this point given the current growth in 2021 we will still need to find research funding (100k) to continue the current investment in R&D.
+
+Also as the scope of CryptPad continues to grow with many applications and a lot of features, we would like to be able to hire. This won't be possible without additional funding, which stresses the importance of subscriptions and donations.
 
 # 2021 Funding
 
-As our team grows, we need to plan our funding more in advance, so we are already tackling the 2021 funding budget. We except for the current team size to require around 200-210kEuros of budget.
+In 2021 thanks to the NGI DAPSI project we have been able to complete our funding for 2021.
 
-We are already expecting:
+We have secured:
 
 - 40k is extra French Crédit Impôt Recherche for a young PHD 
 - 50K from the NLNet Dialogue project
-- 50k of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donations and factor in some growth
-
-This requires still between around 60k-70k of funding. We do count on CryptPad.fr and OpenCollective supporters to help us out secure the 2021 funding budget and we will look for more research projects to find additional funding.
+- 10K from the NGI DAPSI "INTEROFFICE" project
+- 50k or more of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donations
 
 # 2020 Funding 
 
