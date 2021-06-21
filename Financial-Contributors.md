@@ -3,12 +3,12 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 
 # Summary of the CryptPad funding
 
-| Year	| Spending  (without Crédit Impôt Recherche) | Extra PHD Crédit Impôt Recherche (40k per year for 2020-2022) | Project Funding | Subscriptions | Donations |Total Funding | Final Balance | Cumulative Balance
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2019 (March to December) | 92k | 75k | | 10k | 4.5k | 89.5k | -2.5k | -2.5k 
+| Year	| Spending  (without Crédit Impôt Recherche) | Extra PHD Crédit Impôt Recherche (40k per year for 2020-2022) | Project Funding | Subscriptions | Donations |Total Funding | Final Balance | Cumulative Balance |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2019 (March to December) | 92k | 75k | | 10k | 4.5k | 89.5k | -2.5k | -2.5k |
 | 2020 | 145k | 40k | 109k | 20k | 8.5k | 177.5k | -8k | -10.5k |
-| 2021 | 227.5k | 40k | 150k | 35k | 15k | 240k | +12.5k | +2k
-| 2022 | 206k | 35k | To find: 100k | Grow to 45k | Grow 25k | 205k | -1k | +1k
+| 2021 | 227.5k | 40k | 150k | 35k | 15k | 240k | +12.5k | +2k |
+| 2022 | 206k | 35k | To find: 100k | Grow to 45k | Grow 25k | 205k | -1k | +1k |
 
 # 2022 Funding
 
