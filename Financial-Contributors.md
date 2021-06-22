@@ -24,7 +24,7 @@ We have secured:
 
 - 40k is extra French Crédit Impôt Recherche for a young PHD 
 - 50K from the NLNet Dialogue project
-- 10K from the NGI DAPSI "INTEROFFICE" project
+- 100K from the NGI DAPSI "INTEROFFICE" project
 - 50k or more of CryptPad.fr subscriptions and donations from Open Collective if we consider the current trend of subscriptions and donations
 
 # 2020 Funding 
