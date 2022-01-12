@@ -7,7 +7,7 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 (March to December) | 92k | 75k | | 10k | 4.5k | 89.5k | -2.5k | -2.5k |
 | 2020 | 145k | 40k | 109k | 20k | 8.5k | 177.5k | -8k | -10.5k |
-| 2021 | 227.5k | 40k | 150k | 35k | 15k | 240k | +12.5k | +2k |
+| 2021 | 227.5k | 40k | 150k | 35k | 14k | 240k | +11.5k | +1k |
 | 2022 | 206k | 35k | To find: 100k | Grow to 45k | Grow 25k | 205k | -1k | +1k |
 
 # 2022 Funding
