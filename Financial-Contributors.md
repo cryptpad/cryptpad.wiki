@@ -1,6 +1,8 @@
 
 CryptPad would not be alive without our financial contributors allowing to fund the development of the CryptPad software as an Open Source project. 
 
+Join the supporters of CryptPad on [Open Collective](https://opencollective.com/cryptpad).
+
 # Summary of the CryptPad funding
 
 | Year	| Spending  (without Crédit Impôt Recherche) | Extra PHD Crédit Impôt Recherche (40k per year for 2020-2022) | Project Funding | Subscriptions | Donations |Total Funding | Final Balance | Cumulative Balance |
