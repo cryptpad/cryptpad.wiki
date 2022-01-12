@@ -8,13 +8,15 @@ CryptPad would not be alive without our financial contributors allowing to fund 
 | 2019 (March to December) | 92k | 75k | | 10k | 4.5k | 89.5k | -2.5k | -2.5k |
 | 2020 | 145k | 40k | 109k | 20k | 8.5k | 177.5k | -8k | -10.5k |
 | 2021 | 227.5k | 40k | 150k | 35k | 14k | 240k | +11.5k | +1k |
-| 2022 | 206k | 35k | To find: 100k | Grow to 45k | Grow 25k | 205k | -1k | +1k |
+| 2022 | 206k + ? | 35k | To find: 100k + ? | Grow to 45k | Grow 25k | 205k | -1k | +0k |
 
 # 2022 Funding
 
-While we expect a growth of subscription and donations in 2022 (70k+), at this point given the current growth in 2021 we will still need to find research funding (100k) to continue the current investment in R&D.
+While we expect a growth of subscription and donations in 2022 (70k+), at this point given the current growth in 2021 we will still need to find research funding (100k and more for hiring) to continue the current investment in R&D. We believe we should be able to get decent funding.
 
 Also as the scope of CryptPad continues to grow with many applications and a lot of features, we would like to be able to hire. This won't be possible without additional funding, which stresses the importance of subscriptions and donations.
+
+We also expect in 2022 to propose some Support and Hosting offers for organizations for private instances of CryptPad. This could also bring additional funding to the CryptPad project.
 
 # 2021 Funding
 
