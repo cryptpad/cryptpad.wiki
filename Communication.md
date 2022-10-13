@@ -3,7 +3,7 @@ The simplest way to help CryptPad is to communicate about the project. As an Ope
 
 - Using CrytpPad and demonstrating it to friends and colleagues, highlighting why privacy is important.
 - Posting about CryptPad on social media.
-- Following and relaying our own communications from our [Blog](https://blog.cryptpad.fr/), from [Mastodon](https://social.weho.st/@cryptpad) or [Twitter](https://twitter.com/cryptpad).
+- Following and relaying our own communications from our [Blog](https://blog.cryptpad.org), from [Mastodon](https://fosstodon.org/@cryptpad) or [Twitter](https://twitter.com/cryptpad).
 - Relaying the [CryptPad Crowdfunding](https://opencollective.com/cryptpad).
 - Helping to maintain CryptPad entries in directories.
 - Presenting CryptPad in conferences or meetups, or inviting the team to present (see below).
@@ -27,9 +27,9 @@ We have a [CryptPad channel](https://peertube.xwiki.com/accounts/cryptpad/video-
 If you are interested to participate to the CryptPad communication internationally or locally in your country, add yourself to this page and what activities you are volunteering to:
 
 * [Ludovic Dubost](http://github.com/ldubost/), Mastodon: https://framapiaf.org/@ldubost, Presenting in French and English, Social Media, presence on stands
-* [Aaron MacSween](https://github.com/ansuz), Mastodon: https://social.privacytools.io, Presenting in English, Social Media, presence on stands
+* [Aaron MacSween](https://github.com/ansuz), Presenting in English, Social Media, presence on stands
 
-If you need help contact us on our [#cryptpad matrix channel](https://riot.im/app/#/room/#cryptpad:matrix.org). 
+If you need help contact us on our [matrix space](https://matrix.to/#/#cryptpad:matrix.xwiki.com). 
 
 # Previous talks, presentations, interviews or articles about CryptPad
 
